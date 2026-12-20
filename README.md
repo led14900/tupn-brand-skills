@@ -15,6 +15,11 @@ Mô tả của mỗi skill nói rõ khi nào chuyển sang skill khác, nên có
 
 **Dùng chung cả bộ:** thang mức lỗi Nặng (chặn duyệt) / Vừa (sửa trong vòng này) / Nhẹ (ghi nhận); một bảng thuật ngữ Việt–Anh (trong `brand-guideline-vn/references/khung-guideline.md`); quy tắc kiểm chữ Việt có dấu; nguyên tắc "không kiểm được thì nói chưa kiểm".
 
+
+## Cài nhanh trên Claude (một lần, đủ 4 skill)
+
+Tải `dist/TUPN-brand-skills-plugin-v1.1.zip` → Claude web/desktop → **Plugins → Add → Upload plugin** → chọn file. Không upload file zip gói nguồn có 4 skill trong cùng một zip mà không có `.claude-plugin/plugin.json` (Claude sẽ báo lỗi "Zip must contain exactly one SKILL.md"). Muốn cài từng skill riêng thì dùng các file `.skill` trong `dist/`.
+
 ## Thử nhanh
 
 - "Xem giúp poster khai trương này ổn chưa, mai in" (kèm ảnh) → `design-review-vn`
