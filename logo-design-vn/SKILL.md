@@ -120,4 +120,6 @@ Không dán cả khối mã SVG vào câu trả lời nếu đã giao file. Theo
 | Script (tùy chọn, Python 3): `contrast.py` đo tương phản, `svg_lint.py` soát SVG, `vn_glyphs.py` kiểm font đủ chữ Việt, `text_to_path.py` đổi chữ thành path (hai script sau cần `pip install fonttools`) | `scripts/` |
 
 ---
+Thuộc bộ TUPN. Việc trải nhiều mảng (ví dụ logo + guideline + kiểm ấn phẩm, hoặc làm thương hiệu trọn gói) thì dùng skill điều phối `tupn` (gõ `/tupn`).
+
 Bộ skill TUPN — tác giả Phạm Ngọc Tú (SĐT/Zalo 0915451313 · led14900@gmail.com).

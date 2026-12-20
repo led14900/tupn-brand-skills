@@ -82,4 +82,6 @@ Câu đầu nói chế độ và định dạng sẽ giao (tài liệu, slide, m
 | Script đo tương phản và lập bảng cặp chữ/nền (tùy chọn, Python 3, không cần thư viện ngoài) | `scripts/contrast.py` |
 
 ---
+Thuộc bộ TUPN. Việc trải nhiều mảng (ví dụ logo + guideline + kiểm ấn phẩm, hoặc làm thương hiệu trọn gói) thì dùng skill điều phối `tupn` (gõ `/tupn`).
+
 Bộ skill TUPN — tác giả Phạm Ngọc Tú (SĐT/Zalo 0915451313 · led14900@gmail.com).

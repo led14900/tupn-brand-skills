@@ -151,4 +151,6 @@ Người dùng chỉ hỏi nhanh ("ổn không?") thì trả lời gọn: kết 
 | Ví dụ thẩm định mẫu (lỗi điển hình, cách sửa, một báo cáo điền đủ) | `references/vi-du-tham-dinh.md` |
 
 ---
+Thuộc bộ TUPN. Việc trải nhiều mảng (ví dụ logo + guideline + kiểm ấn phẩm, hoặc làm thương hiệu trọn gói) thì dùng skill điều phối `tupn` (gõ `/tupn`).
+
 Bộ skill TUPN — tác giả Phạm Ngọc Tú (SĐT/Zalo 0915451313 · led14900@gmail.com).

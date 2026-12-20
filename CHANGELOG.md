@@ -2,6 +2,19 @@
 
 Tác giả: Phạm Ngọc Tú — SĐT/Zalo: 0915451313 — Email: led14900@gmail.com
 
+## 1.2
+
+### Mới: skill điều phối `tupn`
+- Gõ `/tupn` để bắt đầu: không kèm yêu cầu thì hiện menu 6 lựa chọn; có yêu cầu thì nhận diện và chuyển sang đúng skill con, nói rõ chuyển sang đâu và vì sao.
+- Bảng phân vai bốn skill con và các ca biên (logo sai trên một ấn phẩm / trên nhiều điểm chạm / logo tự nó yếu; sửa guideline cũ vs kiểm thực tế có theo guideline).
+- Bốn quy trình phối hợp: A — thương hiệu mới; B — rebrand; C — chuẩn bị chiến dịch; D — kiểm tra nhanh. Dữ kiện bước trước dùng lại cho bước sau.
+- Cách "chuyển" chạy được trên mọi nền tảng: gọi skill theo tên nếu có công cụ; không thì đọc `SKILL.md` của skill con; skill con chưa cài thì báo và gợi ý cài cả bộ.
+- Bốn skill con có thêm dòng trỏ về `tupn` cho việc trải nhiều mảng.
+
+### Đóng gói và tài liệu
+- Bản plugin Claude (`.claude-plugin/plugin.json` + icon) cài một lần đủ 5 skill.
+- README trên GitHub có hình minh họa: tổng quan, quy trình `/tupn`, từng skill, cách cài.
+
 ## 1.1
 
 ### Chung cả bộ

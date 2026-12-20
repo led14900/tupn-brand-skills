@@ -139,4 +139,6 @@ Chi tiết, mẫu bảng và checklist ở `references/quan-tri-va-chuyen-doi.md
 | Thương hiệu B2B, công nghiệp, dự án; tài liệu song ngữ; nhiều logo đối tác | `references/b2b-cong-nghiep-song-ngu.md` |
 
 ---
+Thuộc bộ TUPN. Việc trải nhiều mảng (ví dụ logo + guideline + kiểm ấn phẩm, hoặc làm thương hiệu trọn gói) thì dùng skill điều phối `tupn` (gõ `/tupn`).
+
 Bộ skill TUPN — tác giả Phạm Ngọc Tú (SĐT/Zalo 0915451313 · led14900@gmail.com).
