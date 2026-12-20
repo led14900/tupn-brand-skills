@@ -1,0 +1,48 @@
+# CHANGELOG — Bộ skill Thiết kế & Nhận diện thương hiệu TUPN
+
+Tác giả: Phạm Ngọc Tú — SĐT/Zalo: 0915451313 — Email: led14900@gmail.com
+
+## 1.1
+
+### Chung cả bộ
+- Đặt tên bộ là TUPN; thêm thông tin tác giả vào README, cuối mỗi SKILL.md và gói portable. Số liệu thống kê ghi là "số liệu tham khảo do TUPN tổng hợp", kèm nhắc kiểm chứng trước khi trích dẫn.
+- Thang mức lỗi dùng chung **Nặng / Vừa / Nhẹ** cho cả bốn skill (trước đây mỗi skill một cách gọi).
+- Thống nhất thuật ngữ: "vùng an toàn" (thay "khoảng an toàn"); thêm bảng thuật ngữ Việt–Anh.
+- Viết lại phần mô tả (description) của cả bốn skill: thêm cụm từ kích hoạt Việt + Anh, nói rõ ranh giới "một ấn phẩm / nhiều điểm chạm / logo / tài liệu" và skill nào dùng thay; sửa lỗi cú pháp YAML tiềm ẩn (dấu hai chấm trong mô tả).
+- Thêm hướng dẫn cho đầu vào khó: chỉ có mô tả lời, ảnh mờ, tài liệu nhiều trang, ảnh chụp website, carousel, storyboard video, tài liệu song ngữ, thương hiệu B2B/công nghiệp.
+- Thêm quy tắc kiểm chữ tiếng Việt có dấu (dấu bị cắt, lệch font, giãn dòng, ngắt dòng, chính tả – số liệu).
+
+### design-review-vn
+- Thêm chế độ **Duyệt vòng sửa** và quy trình các vòng góp ý (bảng đối chiếu Đã sửa / Sửa chưa tới / Chưa sửa / Phát sinh; phân biệt "lỗi" và "đổi brief").
+- Báo cáo có **Kết luận** (Duyệt / Duyệt sau khi sửa lỗi Nặng / Chưa duyệt), dòng Giả định, mức cho từng lỗi; có bản trả lời gọn cho câu hỏi nhanh.
+- File mới: `references/tinh-huong-dau-vao.md`, `references/chu-viet-de-doc.md`.
+- `brief-va-phan-cap.md`: thêm mục quy trình, bổ sung brief cho bộ nhiều kích thước, tài liệu nhiều trang, song ngữ, video, B2B.
+- `ung-dung-in-an-online.md`: thêm checklist soát file trước khi gửi in.
+- `vi-du-tham-dinh.md`: thêm Ví dụ 7 — một báo cáo điền đủ cho bìa brochure song ngữ khu công nghiệp; trung tính hóa tên và chi tiết các ví dụ.
+- `9-bi-kip.md`: sửa cách gọi nhóm font (bốn nhóm, nhóm có chân chia hai loại).
+
+### brand-identity-system-vn
+- Thêm chế độ **Đổi mới nhận diện**; viết quy trình và mẫu đầu ra cho **Dựng khung**, **Kế hoạch quản trị** (trước đây chỉ có tên chế độ).
+- Audit: xử lý khi thiếu guideline/ít mẫu/chỉ có ảnh chụp; trạng thái "?" cho ô không đủ dữ kiện; bước tìm nguyên nhân gốc; thứ tự ưu tiên sửa; mục "Chưa kiểm được".
+- File mới: `references/quan-tri-va-chuyen-doi.md` (vai trò, kho file gốc, duyệt theo mức rủi ro, bốn mức đổi mới, lộ trình theo đợt), `references/b2b-cong-nghiep-song-ngu.md` (điểm chạm B2B, nhiều logo, song ngữ).
+- `audit-checklist.md`, `yeu-to-bo-tro.md`, `diem-cham.md`: bổ sung kiểm chữ Việt, song ngữ, kho file, đối tác.
+
+### logo-design-vn
+- Sửa lỗi script: `svg_lint.py` trước đây bỏ sót stroke/fill khai trong `style="..."`, stroke thừa kế từ `<g>`, `<clipPath>`, độ trong suốt, số lẻ dài ở `points`, gộp sai màu viết khác kiểu, và báo lỗi thô khi thiếu file; `contrast.py` không nhận `rgb()`, HEX 8 chữ số; `vn_glyphs.py` sập khi thiếu tham số hoặc thiếu file, chỉ đọc font đầu của file `.ttc`.
+- Script mới `text_to_path.py` (đổi chữ thành path; phỏng theo vnlogos, MIT) và `contrast.py --pairs`; thêm `svg_lint.py --strict`; `vn_glyphs.py --text` cảnh báo bản IN HOA thiếu chữ.
+- Thêm chế độ **Vẽ lại** (logo của chính khách từ ảnh), xử lý đầu vào đặc biệt, cách giao khi không outline được chữ, công thức tính tương phản bằng tay.
+- `phong-van-brief.md`: mục tên dài/song ngữ/viết tắt; thêm sáo mòn ngành công nghiệp, giáo dục. `chu-viet.md`: bỏ một font chưa kiểm chứng khỏi danh sách, thêm cảnh báo font phổ biến thiếu chữ Việt, quy tắc hộp bao có dấu. `ban-giao.md`: đặt tên file, đồng thương hiệu.
+- Kèm `LICENSE-vnlogos.txt`.
+
+### brand-guideline-vn
+- Sửa lệch số mục giữa mẫu tài liệu và khung 12 phần (mẫu dẫn "xem mục 10" nhưng mục đó là số 9); mẫu nay đủ 12 mục, có bảng tầng tuân thủ, bảng cặp chữ/nền, đồng thương hiệu, phụ lục thuật ngữ và lịch sử phiên bản.
+- Thêm **quy tắc chữ tiếng Việt** vào khung, mẫu, quick guide, checklist và tokens (giãn dòng tiêu đề nâng lên cho chữ có dấu chồng).
+- Thêm chế độ **Phụ lục riêng**; hướng dẫn khi chỉ có ảnh logo, guideline cũ, chưa có quy chuẩn, B2B/song ngữ.
+- Thêm `scripts/contrast.py` và công thức tính tay để bước "đo tương phản" làm được thật.
+
+### Gói portable và README
+- Viết lại `CUSTOM-GPT-INSTRUCTIONS.md` theo các thay đổi trên (vẫn dưới 8.000 ký tự).
+- README: bảng script, câu thử nhanh, mục Tác giả / Liên hệ.
+
+## 1.0
+- Bản đầu: bốn skill, gói portable.

@@ -1,0 +1,140 @@
+{
+  "$schema-note": "Mẫu design tokens cho brand-guideline-vn. Thay giá trị trong ngoặc vuông và mọi mã màu mẫu. Màu ghi HEX; CMYK/Pantone là ước lượng, cần in thử. contrast_measured phải đo lại sau khi đổi màu (scripts/contrast.py). lineHeight đặt theo chữ Việt có dấu chồng — đừng hạ tiêu đề xuống dưới 1.2.",
+  "brand": {
+    "id": "[ten-thuong-hieu]",
+    "name": "[Tên Thương Hiệu]",
+    "version": "1.0"
+  },
+  "color": {
+    "light": {
+      "paper": {
+        "value": "#F4ECDF",
+        "material": "[giấy điệp]"
+      },
+      "ink": {
+        "value": "#2B211B",
+        "material": "[than tre]"
+      },
+      "brand": {
+        "value": "#8A4521",
+        "material": "[cà phê rang bơ]"
+      },
+      "accent": {
+        "value": "#C98A2E",
+        "material": "[vàng hoa hoè]",
+        "note": "không dùng cho chữ nhỏ nếu tương phản < 4.5:1"
+      }
+    },
+    "dark": {
+      "paper": {
+        "value": "#1B1511"
+      },
+      "ink": {
+        "value": "#EFE4D2"
+      },
+      "brand": {
+        "value": "#D98B55"
+      },
+      "accent": {
+        "value": "#E2A94B"
+      }
+    },
+    "print": {
+      "brand": {
+        "cmyk": "[C/M/Y/K]",
+        "pantone": "[mã gần nhất]"
+      }
+    },
+    "ratio": {
+      "dominant": 0.6,
+      "secondary": 0.3,
+      "accent": 0.1
+    },
+    "contrast_measured": {
+      "ink_on_paper": 13.41,
+      "brand_on_paper": 6.06,
+      "accent_on_paper": 2.5
+    }
+  },
+  "typography": {
+    "primary": {
+      "family": "[Be Vietnam Pro]",
+      "license": "[OFL]",
+      "source": "[url]"
+    },
+    "fallback": {
+      "family": "[Arial, 'Segoe UI', Roboto, sans-serif]"
+    },
+    "scale": {
+      "h1": {
+        "size": "32px",
+        "weight": 700,
+        "lineHeight": 1.25
+      },
+      "h2": {
+        "size": "24px",
+        "weight": 600,
+        "lineHeight": 1.3
+      },
+      "body": {
+        "size": "16px",
+        "weight": 400,
+        "lineHeight": 1.5
+      },
+      "caption": {
+        "size": "13px",
+        "weight": 400,
+        "lineHeight": 1.45
+      }
+    },
+    "tracking": 0,
+    "vietnamese": {
+      "requireFullDiacritics": true,
+      "testString": "Ấ Ễ Ộ Ở Ữ ẵ ỹ đ Đ",
+      "minLineHeightHeading": 1.2,
+      "minLineHeightBody": 1.4,
+      "note": "font chính và fallback phải đủ chữ Việt ở mọi độ đậm dùng"
+    }
+  },
+  "logo": {
+    "clearSpace": "[1x chiều cao chữ đầu wordmark]",
+    "minSize": {
+      "horizontal": {
+        "print_mm": "[__]",
+        "screen_px": "[__]"
+      },
+      "vertical": {
+        "print_mm": "[__]",
+        "screen_px": "[__]"
+      },
+      "symbol": {
+        "print_mm": "[__]",
+        "screen_px": 16
+      }
+    },
+    "files": [
+      "logo-ngang.svg",
+      "logo-doc.svg",
+      "symbol.svg",
+      "symbol-mono.svg",
+      "favicon.svg",
+      "app-icon.svg"
+    ]
+  },
+  "spacing": {
+    "unit": "8px",
+    "scale": [
+      4,
+      8,
+      16,
+      24,
+      32,
+      48,
+      64
+    ]
+  },
+  "radius": {
+    "default": "[8px]"
+  },
+  "css_example": ":root{--brand-paper:#F4ECDF;--brand-ink:#2B211B;--brand-brand:#8A4521;--brand-accent:#C98A2E}@media (prefers-color-scheme:dark){:root{--brand-paper:#1B1511;--brand-ink:#EFE4D2;--brand-brand:#D98B55;--brand-accent:#E2A94B}}"
+}
