@@ -33,7 +33,7 @@ Khung câu hỏi dùng để quy trình hóa việc duyệt ấn phẩm. Bộ c�
 
 16. **Có trùng ý tưởng với sản phẩm khác trên thị trường?** Giai đoạn "tham khảo" vừa để tìm ý mới vừa để kiểm tra trùng lặp.
 17. **Có khó thi công/triển khai không?** Đẹp trên màn hình chưa đủ; phải sống được ở thành phẩm. Ấn phẩm digital phải hiển thị tốt và phối hợp được với hoạt động online khác.
-18. **In xong có sai màu không?** Thành phẩm không bao giờ giống hệt màn hình; chênh lệch khoảng 20% thường chấp nhận được, vượt quá phải chỉnh.
+18. **In xong có sai màu không?** Thành phẩm không bao giờ giống hệt màn hình; sai lệch đo bằng ΔE so với mẫu chuẩn đã ký, không ước bằng %. Mốc hay dùng: màu nhận diện ΔE khoảng 2–3, màu nền CMYK theo ISO 12647-2 tối đa khoảng 5; ngưỡng cuối chốt với nhà in trước khi chạy máy. Chỉ có ảnh màn hình thì không kết luận.
 19. **Đã tối ưu chi phí chưa?** Hình ảnh, màu, kích thước, chất liệu, gia công đều tác động tới chi phí.
 20. **Đã đáp ứng hết yêu cầu đặt ra?** Đối chiếu lại brief: đạt bao nhiêu phần trăm kỳ vọng, có gì bị bỏ sót. Brief rõ ngay từ đầu giúp duyệt có cơ sở và giảm mâu thuẫn.
 

@@ -17,7 +17,7 @@ LỖI (thoát mã 1):
 CẢNH BÁO:
   - opacity / fill-opacity < 1 (bản một màu, khắc, thêu không giữ được độ trong)
   - tọa độ quá 2 chữ số thập phân; path quá 300 lệnh (dấu hiệu trace/AI sinh)
-  - quá 4 màu; có <g>; path nhiều đường con mà thiếu fill-rule="evenodd"
+  - quá 4 màu; có <g>; path nhiều đường con mà không khai fill-rule
   - hình không khai fill (mặc định đen); <svg> có width/height cố định
   - thiếu <title>; file tên có "mono" mà dùng màu khác currentColor;
     file tên có symbol/favicon/app-icon/maskable mà viewBox không vuông
@@ -124,6 +124,8 @@ def lint(path):
                 errors.append(f"<{tag}> có {key}")
         for key in ("opacity", "fill-opacity"):
             val = as_float(p.get(key, "1"), 1.0)
+            if val is not None and p.get(key, "").strip().endswith("%"):
+                val /= 100
             if val is not None and val < 1:
                 warns.append(f"<{tag}> có {key}={p[key]}: bản một màu/khắc/thêu không giữ được độ trong — dùng màu đặc")
         for key in ("fill", "stroke"):
@@ -157,8 +159,8 @@ def lint(path):
             if found:
                 warns.append(f"path có {len(found)} số quá 2 chữ số thập phân (ví dụ {found[0]})")
             subpaths = len(re.findall(r"[Mm]", d))
-            if subpaths > 1 and eff.get("fill-rule") != "evenodd":
-                warns.append("path nhiều đường con mà không có fill-rule=\"evenodd\": kiểm lỗ khoét")
+            if subpaths > 1 and eff.get("fill-rule") not in ("evenodd", "nonzero"):
+                warns.append("path nhiều đường con mà không khai fill-rule: hình khoét lỗ dùng evenodd, chữ outline dùng nonzero")
         for child in el:
             walk(child, eff)
 

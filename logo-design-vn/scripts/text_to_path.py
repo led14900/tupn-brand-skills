@@ -25,9 +25,8 @@ Lưu ý:
   - Script không đọc kerning GPOS của font: nhìn kết quả ở cỡ lớn và nhỏ rồi chỉnh
     --tracking / --kern bằng mắt. Font biến thiên (variable) không kèm --wght sẽ được vẽ ở
     độ đậm mặc định của file (có khi là Thin) — script in tên kiểu đã dùng để kiểm lại.
-  - Path sinh từ font dùng luật tô mặc định (nonzero), nên svg_lint sẽ cảnh báo "nhiều đường con
-    mà không có evenodd": với chữ outline từ font đây là cảnh báo chấp nhận được, miễn lỗ chữ
-    (a, o, đ, ô…) hiện đúng khi nhìn bản render.
+  - Path sinh từ font dùng luật tô nonzero (script ghi rõ trong file). Nhìn bản render để chắc
+    lỗ chữ (a, o, đ, ô…) hiện đúng.
   - Ghi lại font, phiên bản, giấy phép và các tham số đã dùng vào bàn giao ("bản chữ sống").
 Mã thoát: 0 xong, 2 thiếu chữ / sai tham số / thiếu fontTools.
 """
@@ -142,7 +141,7 @@ def main():
         return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
 
     title = esc(a.title or text)
-    body = "\n".join(f'<path fill="{esc(a.fill)}" d="{d}"/>' for d in paths)
+    body = "\n".join(f'<path fill="{esc(a.fill)}" fill-rule="nonzero" d="{d}"/>' for d in paths)
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{vb}" role="img" aria-label="{title}">\n'
            f"<title>{title}</title>\n{body}\n</svg>\n")
     if a.out:

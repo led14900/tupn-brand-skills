@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img alt="version" src="https://img.shields.io/badge/version-1.2-8A4521">
+  <img alt="version" src="https://img.shields.io/badge/version-1.2.1-8A4521">
   <img alt="skills" src="https://img.shields.io/badge/skills-5-2E3A5C">
   <img alt="language" src="https://img.shields.io/badge/ngôn_ngữ-Tiếng_Việt-3F6B4F">
   <img alt="standard" src="https://img.shields.io/badge/chuẩn-SKILL.md-C98A2E">
@@ -132,8 +132,12 @@ brand-guideline-vn/          # brand guideline (+ assets/, scripts/)
 dist/                        # bản cài sẵn: plugin .zip + 5 file .skill
 portable/                    # Custom GPT / Gem: instructions + knowledge 1 file
 docs/images/                 # hình minh họa (PNG + SVG nguồn)
+packaging/                   # plugin.json + icon cho bản plugin
+scripts/build.py             # sinh lại dist/ và KNOWLEDGE-ALL-IN-ONE.md từ các thư mục skill
 CHANGELOG.md
 ```
+
+Sửa skill thì sửa ở thư mục skill, tăng `version` trong `packaging/plugin.json`, rồi chạy `python3 scripts/build.py`. Không sửa tay `dist/` và `portable/KNOWLEDGE-ALL-IN-ONE.md`.
 
 ## Script kiểm tra (tùy chọn, Python 3)
 

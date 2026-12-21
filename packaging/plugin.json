@@ -1,0 +1,21 @@
+{
+  "name": "tupn-brand-skills",
+  "version": "1.2.1",
+  "description": "Bộ skill TUPN về thiết kế và nhận diện thương hiệu (tiếng Việt). Gõ /tupn để bắt đầu: thẩm định ấn phẩm, quản trị hệ thống nhận diện, thiết kế logo Việt, soạn brand guideline.",
+  "author": {
+    "name": "Phạm Ngọc Tú",
+    "email": "led14900@gmail.com"
+  },
+  "homepage": "https://github.com/led14900/tupn-brand-skills",
+  "repository": "https://github.com/led14900/tupn-brand-skills",
+  "license": "Xem README",
+  "keywords": [
+    "brand",
+    "design",
+    "logo",
+    "guideline",
+    "vietnamese",
+    "tupn"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

@@ -6,7 +6,7 @@ Script kiểm được phần máy kiểm (cấu trúc SVG, tương phản, đ�
 
 Agent không render được ảnh thì nói rõ bài nào chưa làm được bằng mắt, không tự nhận "đã kiểm 16 px".
 
-**Script kiểm được gì:** `svg_lint.py` đọc cả thuộc tính trực tiếp, `style="..."` và giá trị thừa kế từ nhóm cha; báo lỗi với chữ chưa outline, ảnh nhúng, gradient, filter, mask, clipPath, stroke, transform; cảnh báo với độ trong suốt, số lẻ dài, path quá dài, quá 4 màu, hình không khai fill, bản `mono` còn màu cứng, symbol không vuông (`--strict` để coi cảnh báo là lỗi). Wordmark outline từ font sẽ có cảnh báo "nhiều đường con mà không có evenodd" — chấp nhận được nếu lỗ chữ hiện đúng trên bản render. `contrast.py` đo tương phản; `vn_glyphs.py` kiểm font có đủ chữ.
+**Script kiểm được gì:** `svg_lint.py` đọc cả thuộc tính trực tiếp, `style="..."` và giá trị thừa kế từ nhóm cha; báo lỗi với chữ chưa outline, ảnh nhúng, gradient, filter, mask, clipPath, stroke, transform; cảnh báo với độ trong suốt, số lẻ dài, path quá dài, quá 4 màu, hình không khai fill, bản `mono` còn màu cứng, symbol không vuông (`--strict` để coi cảnh báo là lỗi). Path nhiều đường con phải khai `fill-rule`: `evenodd` cho hình khoét lỗ, `nonzero` cho chữ outline từ font. `contrast.py` đo tương phản; `vn_glyphs.py` kiểm font có đủ chữ.
 
 **Xếp mức lỗi** (dùng chung cả bộ skill): **Nặng** — logo không dùng được hoặc gây rủi ro (không đọc được ở cỡ dùng thật, sai chính tả/dấu, giống logo có sẵn, hình bị đọc thành thứ phản cảm, dưới sàn tương phản); **Vừa** — dùng được nhưng yếu rõ (mối nối, khoảng chữ, bản tối, lockup chưa cân); **Nhẹ** — tinh chỉnh.
 
@@ -17,7 +17,7 @@ Agent không render được ảnh thì nói rõ bài nào chưa làm được b
 3. **Âm bản.** Bản tối trên nền tối: mảng sáng trên nền tối trông béo ra — có khi phải làm mảnh hơn.
 4. **Lật gương.** Lật ngang symbol: nếu trông "đúng" hơn bản gốc, hoặc bất đối xứng trông như lỗi → sửa.
 5. **Nheo mắt.** Làm mờ 4–6 px: bóng dáng còn đọc không; có thành khuôn mặt, bia tập bắn, cây nấm, cái que không.
-6. **Chữ cái ngoài ý muốn.** Symbol có vô tình thành chữ cái, chữ Hán (大, 井, 王), dấu cộng, chữ thập, chữ vạn? Wordmark có cặp dính (rn→m, cl→d, vv→w)?
+6. **Chữ cái ngoài ý muốn.** Symbol có vô tình thành chữ cái, chữ Hán (大, 井, 王), dấu cộng, chữ thập, chữ vạn? Wordmark có cặp dính (rn→m, cl→d, vv→w)? Chữ i có mất chấm, dấu cách điệu có bị đọc thành thiếu dấu?
 7. **Mối nối.** Phóng 400–800%: không nút thắt, bậc gãy, cong gãy, lỗ chữ bị bóp.
 8. **Cạnh đối thủ.** Đặt cùng cỡ quang học với 3–4 logo cùng ngành (logo thật chỉ dùng để so, không đưa vào bản giao): lẫn không, nổi không.
 9. **Lặp lại.** Xếp hàng, lưới, họa tiết, avatar tròn: còn đẹp và đọc được.

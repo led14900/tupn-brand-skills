@@ -2,6 +2,15 @@
 
 Tác giả: Phạm Ngọc Tú — SĐT/Zalo: 0915451313 — Email: led14900@gmail.com
 
+## 1.2.1
+
+- **Sửa sai chuyên môn:** bỏ mốc "màu in lệch 20% là chấp nhận được"; dùng ΔE so với mẫu chuẩn, ngưỡng chốt với nhà in.
+- **logo-design-vn:** thêm luật giữ chấm trên của chữ i khi cách điệu dấu nặng ("Dịch", không phải "Dıch") và đưa vào bài thử số 6.
+- `text_to_path.py` ghi rõ `fill-rule="nonzero"`, nên `svg_lint.py` không còn báo cảnh báo giả với chữ do chính script tạo ra; `svg_lint.py` nhận ra `opacity="50%"` (trước đây bỏ sót).
+- **brand-guideline-vn:** tên file logo trong mẫu và tokens khớp với bộ file của logo-design-vn (`lockup-ngang.svg`, `lockup-doc.svg`).
+- Kích thước ảnh bìa Facebook theo cách hiển thị trên máy tính và điện thoại.
+- Thêm `scripts/build.py` sinh lại `dist/` và gói portable từ nguồn (có `--check`), kiểm độ dài mô tả và đường dẫn tài liệu; đưa `plugin.json`, icon vào `packaging/` (trước đây chỉ có trong file zip). Sửa dòng lệnh trong khối code bị biến thành tiêu đề ở `KNOWLEDGE-ALL-IN-ONE.md`.
+
 ## 1.2
 
 ### Mới: skill điều phối `tupn`

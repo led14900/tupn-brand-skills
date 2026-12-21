@@ -50,11 +50,11 @@ Số liệu tham khảo do TUPN tổng hợp (nên kiểm chứng trước khi t
 
 Agent chỉ có ảnh xem trước thì không kiểm được các mục kỹ thuật này: đưa checklist cho người dùng tự hỏi designer hoặc nhà in.
 
-## Kích thước phổ biến (mốc tham khảo năm 2021 — luôn kiểm tra lại thông số hiện hành của từng nền tảng)
+## Kích thước phổ biến (mốc tham khảo — luôn kiểm tra lại thông số hiện hành của từng nền tảng)
 
 | Ấn phẩm | Kích thước |
 |---|---|
-| Ảnh bìa Facebook (fanpage) | 828 × 315 px (ảnh đại diện 180 × 180 px) |
+| Ảnh bìa Facebook (fanpage) | hiển thị khoảng 851 × 315 px trên máy tính, 640 × 360 px trên điện thoại: hai tỉ lệ khác nhau nên chữ, logo đặt ở vùng giữa |
 | Tờ rơi (A5) | 14,8 × 21 cm |
 | Brochure gấp 3 (mở ra) | 30 × 20 cm |
 | Poster A0 / A1 / A2 | 84,1 × 118,9 / 59,4 × 84,1 / 42 × 59,4 cm |

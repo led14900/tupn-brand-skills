@@ -33,8 +33,8 @@ Cần file gốc hoặc chưa chắc cách dùng: liên hệ [đầu mối] trư
 **Phiên bản**
 | Phiên bản | Dùng khi | File |
 |---|---|---|
-| Logo ngang màu | mặc định, header, ấn phẩm ngang | `logo-ngang.svg` |
-| Logo dọc màu | biển đứng, bao bì, ly, túi | `logo-doc.svg` |
+| Logo ngang màu | mặc định, header, ấn phẩm ngang | `lockup-ngang.svg` |
+| Logo dọc màu | biển đứng, bao bì, ly, túi | `lockup-doc.svg` |
 | Biểu tượng | favicon, avatar, không gian hẹp | `symbol.svg` |
 | Đơn sắc đen / trắng | in một màu, khắc, thêu, nền ảnh | `*-mono.svg` |
 

@@ -23,6 +23,7 @@ Phỏng theo vnlogos (`vn-logo/references/chu-viet.md`, MIT), bổ sung quy tắ
 - Dấu hỏi và ngã phải phân biệt được ở cỡ nhỏ nhất của wordmark (nheo mắt ở 16–24 px chiều cao chữ).
 - Râu của ơ, ư gắn vào thân chữ, không lơ lửng.
 - Chữ tự vẽ: dấu cùng độ dày nét và góc với chữ.
+- **Giữ chấm trên của chữ i thường, kể cả khi có dấu nặng (ị).** Biến dấu nặng thành chấm màu mà dùng chữ ı không chấm thì người đọc thấy thiếu dấu ("Dıch"). Các dấu ngồi trên đầu (í, ì, ỉ, ĩ) thay chỗ dấu chấm như trong font. Mọi chỗ cách điệu dấu: so từng chữ với tên gõ bằng font gốc.
 - **Không bỏ dấu cho gọn** trừ khi khách chủ động chọn tên không dấu (ra nước ngoài); khi đó vẫn giữ bản có dấu cho thị trường trong nước và hỏi trước.
 
 ## Chuyển chữ thành path

@@ -77,7 +77,7 @@ Chi tiết từng nhóm, dấu hiệu lỗi và cách sửa trong `references/9-
 
 ### 3. Hậu thiết kế
 
-Trùng ý tưởng với sản phẩm khác trên thị trường? Khó thi công? Rủi ro sai màu khi in (chênh lệch khoảng 20% được xem là ngưỡng chấp nhận; vượt hơn phải chỉnh)? Đã tối ưu chi phí? Đã đáp ứng hết brief?
+Trùng ý tưởng với sản phẩm khác trên thị trường? Khó thi công? Rủi ro sai màu khi in (sai lệch màu in tính bằng ΔE, không tính bằng %; ngưỡng chốt với nhà in, xem câu 18 trong `references/20-cau-hoi.md`)? Đã tối ưu chi phí? Đã đáp ứng hết brief?
 
 ### 4. Chấm điểm, xếp mức và kết luận
 

@@ -1,4 +1,4 @@
-# KIẾN THỨC GỘP — Bộ skill Thiết kế & Nhận diện thương hiệu TUPN (v1.2)
+# KIẾN THỨC GỘP — Bộ skill Thiết kế & Nhận diện thương hiệu TUPN (v1.2.1)
 
 Tác giả: Phạm Ngọc Tú — SĐT/Zalo: 0915451313 — Email: led14900@gmail.com
 
@@ -181,7 +181,7 @@ Chi tiết từng nhóm, dấu hiệu lỗi và cách sửa trong `references/9-
 
 ##### 3. Hậu thiết kế
 
-Trùng ý tưởng với sản phẩm khác trên thị trường? Khó thi công? Rủi ro sai màu khi in (chênh lệch khoảng 20% được xem là ngưỡng chấp nhận; vượt hơn phải chỉnh)? Đã tối ưu chi phí? Đã đáp ứng hết brief?
+Trùng ý tưởng với sản phẩm khác trên thị trường? Khó thi công? Rủi ro sai màu khi in (sai lệch màu in tính bằng ΔE, không tính bằng %; ngưỡng chốt với nhà in, xem câu 18 trong `references/20-cau-hoi.md`)? Đã tối ưu chi phí? Đã đáp ứng hết brief?
 
 ##### 4. Chấm điểm, xếp mức và kết luận
 
@@ -299,7 +299,7 @@ Khung câu hỏi dùng để quy trình hóa việc duyệt ấn phẩm. Bộ c�
 
 16. **Có trùng ý tưởng với sản phẩm khác trên thị trường?** Giai đoạn "tham khảo" vừa để tìm ý mới vừa để kiểm tra trùng lặp.
 17. **Có khó thi công/triển khai không?** Đẹp trên màn hình chưa đủ; phải sống được ở thành phẩm. Ấn phẩm digital phải hiển thị tốt và phối hợp được với hoạt động online khác.
-18. **In xong có sai màu không?** Thành phẩm không bao giờ giống hệt màn hình; chênh lệch khoảng 20% thường chấp nhận được, vượt quá phải chỉnh.
+18. **In xong có sai màu không?** Thành phẩm không bao giờ giống hệt màn hình; sai lệch đo bằng ΔE so với mẫu chuẩn đã ký, không ước bằng %. Mốc hay dùng: màu nhận diện ΔE khoảng 2–3, màu nền CMYK theo ISO 12647-2 tối đa khoảng 5; ngưỡng cuối chốt với nhà in trước khi chạy máy. Chỉ có ảnh màn hình thì không kết luận.
 19. **Đã tối ưu chi phí chưa?** Hình ảnh, màu, kích thước, chất liệu, gia công đều tác động tới chi phí.
 20. **Đã đáp ứng hết yêu cầu đặt ra?** Đối chiếu lại brief: đạt bao nhiêu phần trăm kỳ vọng, có gì bị bỏ sót. Brief rõ ngay từ đầu giúp duyệt có cơ sở và giảm mâu thuẫn.
 
@@ -853,11 +853,11 @@ Số liệu tham khảo do TUPN tổng hợp (nên kiểm chứng trước khi t
 
 Agent chỉ có ảnh xem trước thì không kiểm được các mục kỹ thuật này: đưa checklist cho người dùng tự hỏi designer hoặc nhà in.
 
-#### Kích thước phổ biến (mốc tham khảo năm 2021 — luôn kiểm tra lại thông số hiện hành của từng nền tảng)
+#### Kích thước phổ biến (mốc tham khảo — luôn kiểm tra lại thông số hiện hành của từng nền tảng)
 
 | Ấn phẩm | Kích thước |
 |---|---|
-| Ảnh bìa Facebook (fanpage) | 828 × 315 px (ảnh đại diện 180 × 180 px) |
+| Ảnh bìa Facebook (fanpage) | hiển thị khoảng 851 × 315 px trên máy tính, 640 × 360 px trên điện thoại: hai tỉ lệ khác nhau nên chữ, logo đặt ở vùng giữa |
 | Tờ rơi (A5) | 14,8 × 21 cm |
 | Brochure gấp 3 (mở ra) | 30 × 20 cm |
 | Poster A0 / A1 / A2 | 84,1 × 118,9 / 59,4 × 84,1 / 42 × 59,4 cm |
@@ -1875,7 +1875,7 @@ Không chạy được code hoặc không có file font: vẫn tự soát SVG th
 Bốn vai: `paper` (nền), `ink` (nét chính, chữ), `brand` (màu nhận diện), `accent` (nhấn, tùy chọn) — mỗi vai có bản sáng và bản tối. Mỗi màu phải kể được **chất liệu** nó lấy từ đâu (`references/mau-chat-lieu.md`). Kiểm tương phản với `paper`: ink ≥ 4,5:1; brand ≥ 3:1; accent ≥ 3:1 nếu vẽ vào master.
 ```
 python3 scripts/contrast.py "#F4ECDF" "#2B211B" "#8A4521" "#C98A2E"   # paper ink brand accent
-### thêm --accent-in-master nếu accent có vẽ trong file logo; chạy lại với bộ màu bản tối
+# thêm --accent-in-master nếu accent có vẽ trong file logo; chạy lại với bộ màu bản tối
 python3 scripts/contrast.py --pairs "#FFFFFF" "#F4ECDF" "#2B211B" "#8A4521"   # bảng mọi cặp chữ/nền
 ```
 Không chạy được code: tính tay theo công thức trong `references/mau-chat-lieu.md` và ghi là "ước lượng, chưa đo bằng công cụ". Dưới sàn thì sửa màu (đậm hơn ở bản sáng, sáng hơn ở bản tối), không hạ sàn. Logo phải đứng được ở **một màu**.
@@ -2015,6 +2015,7 @@ Phỏng theo vnlogos (`vn-logo/references/chu-viet.md`, MIT), bổ sung quy tắ
 - Dấu hỏi và ngã phải phân biệt được ở cỡ nhỏ nhất của wordmark (nheo mắt ở 16–24 px chiều cao chữ).
 - Râu của ơ, ư gắn vào thân chữ, không lơ lửng.
 - Chữ tự vẽ: dấu cùng độ dày nét và góc với chữ.
+- **Giữ chấm trên của chữ i thường, kể cả khi có dấu nặng (ị).** Biến dấu nặng thành chấm màu mà dùng chữ ı không chấm thì người đọc thấy thiếu dấu ("Dıch"). Các dấu ngồi trên đầu (í, ì, ỉ, ĩ) thay chỗ dấu chấm như trong font. Mọi chỗ cách điệu dấu: so từng chữ với tên gõ bằng font gốc.
 - **Không bỏ dấu cho gọn** trừ khi khách chủ động chọn tên không dấu (ra nước ngoài); khi đó vẫn giữ bản có dấu cho thị trường trong nước và hỏi trước.
 
 #### Chuyển chữ thành path
@@ -2057,7 +2058,7 @@ Script kiểm được phần máy kiểm (cấu trúc SVG, tương phản, đ�
 
 Agent không render được ảnh thì nói rõ bài nào chưa làm được bằng mắt, không tự nhận "đã kiểm 16 px".
 
-**Script kiểm được gì:** `svg_lint.py` đọc cả thuộc tính trực tiếp, `style="..."` và giá trị thừa kế từ nhóm cha; báo lỗi với chữ chưa outline, ảnh nhúng, gradient, filter, mask, clipPath, stroke, transform; cảnh báo với độ trong suốt, số lẻ dài, path quá dài, quá 4 màu, hình không khai fill, bản `mono` còn màu cứng, symbol không vuông (`--strict` để coi cảnh báo là lỗi). Wordmark outline từ font sẽ có cảnh báo "nhiều đường con mà không có evenodd" — chấp nhận được nếu lỗ chữ hiện đúng trên bản render. `contrast.py` đo tương phản; `vn_glyphs.py` kiểm font có đủ chữ.
+**Script kiểm được gì:** `svg_lint.py` đọc cả thuộc tính trực tiếp, `style="..."` và giá trị thừa kế từ nhóm cha; báo lỗi với chữ chưa outline, ảnh nhúng, gradient, filter, mask, clipPath, stroke, transform; cảnh báo với độ trong suốt, số lẻ dài, path quá dài, quá 4 màu, hình không khai fill, bản `mono` còn màu cứng, symbol không vuông (`--strict` để coi cảnh báo là lỗi). Path nhiều đường con phải khai `fill-rule`: `evenodd` cho hình khoét lỗ, `nonzero` cho chữ outline từ font. `contrast.py` đo tương phản; `vn_glyphs.py` kiểm font có đủ chữ.
 
 **Xếp mức lỗi** (dùng chung cả bộ skill): **Nặng** — logo không dùng được hoặc gây rủi ro (không đọc được ở cỡ dùng thật, sai chính tả/dấu, giống logo có sẵn, hình bị đọc thành thứ phản cảm, dưới sàn tương phản); **Vừa** — dùng được nhưng yếu rõ (mối nối, khoảng chữ, bản tối, lockup chưa cân); **Nhẹ** — tinh chỉnh.
 
@@ -2068,7 +2069,7 @@ Agent không render được ảnh thì nói rõ bài nào chưa làm được b
 3. **Âm bản.** Bản tối trên nền tối: mảng sáng trên nền tối trông béo ra — có khi phải làm mảnh hơn.
 4. **Lật gương.** Lật ngang symbol: nếu trông "đúng" hơn bản gốc, hoặc bất đối xứng trông như lỗi → sửa.
 5. **Nheo mắt.** Làm mờ 4–6 px: bóng dáng còn đọc không; có thành khuôn mặt, bia tập bắn, cây nấm, cái que không.
-6. **Chữ cái ngoài ý muốn.** Symbol có vô tình thành chữ cái, chữ Hán (大, 井, 王), dấu cộng, chữ thập, chữ vạn? Wordmark có cặp dính (rn→m, cl→d, vv→w)?
+6. **Chữ cái ngoài ý muốn.** Symbol có vô tình thành chữ cái, chữ Hán (大, 井, 王), dấu cộng, chữ thập, chữ vạn? Wordmark có cặp dính (rn→m, cl→d, vv→w)? Chữ i có mất chấm, dấu cách điệu có bị đọc thành thiếu dấu?
 7. **Mối nối.** Phóng 400–800%: không nút thắt, bậc gãy, cong gãy, lỗ chữ bị bóp.
 8. **Cạnh đối thủ.** Đặt cùng cỡ quang học với 3–4 logo cùng ngành (logo thật chỉ dùng để so, không đưa vào bản giao): lẫn không, nổi không.
 9. **Lặp lại.** Xếp hàng, lưới, họa tiết, avatar tròn: còn đẹp và đọc được.
@@ -2697,8 +2698,8 @@ Cần file gốc hoặc chưa chắc cách dùng: liên hệ [đầu mối] trư
 **Phiên bản**
 | Phiên bản | Dùng khi | File |
 |---|---|---|
-| Logo ngang màu | mặc định, header, ấn phẩm ngang | `logo-ngang.svg` |
-| Logo dọc màu | biển đứng, bao bì, ly, túi | `logo-doc.svg` |
+| Logo ngang màu | mặc định, header, ấn phẩm ngang | `lockup-ngang.svg` |
+| Logo dọc màu | biển đứng, bao bì, ly, túi | `lockup-doc.svg` |
 | Biểu tượng | favicon, avatar, không gian hẹp | `symbol.svg` |
 | Đơn sắc đen / trắng | in một màu, khắc, thêu, nền ảnh | `*-mono.svg` |
 
