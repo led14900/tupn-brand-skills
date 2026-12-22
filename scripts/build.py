@@ -80,7 +80,7 @@ def main():
     version = json.loads((ROOT / "packaging/plugin.json").read_text(encoding="utf-8"))["version"]
     outputs = {KNOWLEDGE: knowledge(version).encode()}
     plugin = [(f".claude-plugin/{n}", ROOT / "packaging" / n) for n in ("plugin.json", "icon.png")]
-    plugin += [(n, ROOT / n) for n in ("README.md", "CHANGELOG.md")]
+    plugin += [(n, ROOT / n) for n in ("README.md", "CHANGELOG.md", "LICENSE")]
     for skill in SKILLS:
         check_skill(skill)
         files = [(p.relative_to(ROOT).as_posix(), p) for p in skill_files(skill)]

@@ -1,4 +1,4 @@
-# KIẾN THỨC GỘP — Bộ skill Thiết kế & Nhận diện thương hiệu TUPN (v1.3.1)
+# KIẾN THỨC GỘP — Bộ skill Thiết kế & Nhận diện thương hiệu TUPN (v1.3.2)
 
 Tác giả: Phạm Ngọc Tú
 

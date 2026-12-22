@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img alt="version" src="https://img.shields.io/badge/version-1.3.1-8A4521">
+  <img alt="version" src="https://img.shields.io/badge/version-1.3.2-8A4521">
   <img alt="skills" src="https://img.shields.io/badge/skills-5-2E3A5C">
   <img alt="language" src="https://img.shields.io/badge/ngôn_ngữ-Tiếng_Việt-3F6B4F">
   <img alt="standard" src="https://img.shields.io/badge/chuẩn-SKILL.md-C98A2E">
@@ -135,6 +135,7 @@ docs/images/                 # hình minh họa (PNG + SVG nguồn)
 packaging/                   # plugin.json + icon cho bản plugin
 scripts/build.py             # sinh lại dist/ và KNOWLEDGE-ALL-IN-ONE.md từ các thư mục skill
 CHANGELOG.md
+LICENSE
 ```
 
 Sửa skill thì sửa ở thư mục skill, tăng `version` trong `packaging/plugin.json`, rồi chạy `python3 scripts/build.py`. Không sửa tay `dist/` và `portable/KNOWLEDGE-ALL-IN-ONE.md`.
@@ -156,6 +157,10 @@ Agent không chạy được code vẫn dùng skill bình thường — mỗi b�
 
 **Phạm Ngọc Tú** (TUPN)
 SĐT/Zalo: **0915451313** · Email: **led14900@gmail.com**
+
+## Bản quyền
+
+© 2026 Phạm Ngọc Tú. Giữ mọi quyền. Bạn được cài và dùng nguyên bản cho công việc của mình; muốn sửa rồi phát hành, đăng lại hay bán thì cần tác giả đồng ý bằng văn bản. Các phần phỏng theo vnlogos vẫn theo giấy phép MIT. Chi tiết: [LICENSE](LICENSE).
 
 ## Ghi công và lưu ý
 

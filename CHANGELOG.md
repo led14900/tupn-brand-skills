@@ -2,6 +2,10 @@
 
 Tác giả: Phạm Ngọc Tú
 
+## 1.3.2
+
+- Thêm `LICENSE`: giữ mọi bản quyền; các phần phỏng theo vnlogos vẫn theo MIT.
+
 ## 1.3.1
 
 - Thông tin liên hệ chỉ còn ở README, không nằm trong từng SKILL.md và các gói.
