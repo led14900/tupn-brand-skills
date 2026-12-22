@@ -1,6 +1,6 @@
 ---
 name: logo-design-vn
-description: Thiết kế logo gốc cho thương hiệu Việt Nam (quán, sản phẩm, homestay, làng nghề, sự kiện, công ty B2B, dự án, khu công nghiệp) từ câu chuyện thật của khách — phỏng vấn, brief, tránh sáo mòn ngành, ba hướng ý tưởng, vẽ SVG sạch, chữ tiếng Việt có dấu đúng font, bảng màu có kiểm tương phản, 15 bài thử, bộ file bàn giao (lockup ngang/dọc, bản tối, đơn sắc, favicon, app icon). Cũng chấm điểm, phê bình, làm mới, vẽ lại logo của chính khách từ ảnh. Dùng khi người dùng nói "làm logo", "thiết kế logo cho quán/công ty/dự án", "wordmark tiếng Việt", "logo này ổn không", "chấm logo", "đổi màu logo", "làm favicon/app icon", "vector hóa logo", "refresh logo", "design a logo", "logo critique". Không chép hay làm giống logo thương hiệu có thật. Không dùng cho việc viết tài liệu quy chuẩn (dùng brand-guideline-vn); cân nhắc có nên đổi logo hay rà soát đồng bộ nhiều ấn phẩm (dùng brand-identity-system-vn); góp ý poster, banner (dùng design-review-vn).
+description: Thiết kế logo gốc cho thương hiệu Việt và chấm, làm mới, vẽ lại logo của chính khách: SVG sạch, chữ Việt đúng dấu, bộ file bàn giao. Dùng khi người dùng nói "làm logo", "thiết kế logo cho quán/công ty", "logo này ổn không", "chấm logo", "wordmark", "đổi màu logo", "favicon", "app icon", "vector hóa logo", "logo critique". Không dùng để viết quy chuẩn (brand-guideline-vn) hay cân nhắc có nên đổi logo (brand-identity-system-vn).
 ---
 
 # Thiết kế logo Việt
@@ -120,6 +120,4 @@ Không dán cả khối mã SVG vào câu trả lời nếu đã giao file. Theo
 | Script (tùy chọn, Python 3): `contrast.py` đo tương phản, `svg_lint.py` soát SVG, `vn_glyphs.py` kiểm font đủ chữ Việt, `text_to_path.py` đổi chữ thành path (hai script sau cần `pip install fonttools`) | `scripts/` |
 
 ---
-Thuộc bộ TUPN. Việc trải nhiều mảng (ví dụ logo + guideline + kiểm ấn phẩm, hoặc làm thương hiệu trọn gói) thì dùng skill điều phối `tupn` (gõ `/tupn`).
-
-Bộ skill TUPN — tác giả Phạm Ngọc Tú (SĐT/Zalo 0915451313 · led14900@gmail.com).
+Thuộc bộ TUPN, tác giả Phạm Ngọc Tú (SĐT/Zalo 0915451313 · led14900@gmail.com). Việc trải nhiều mảng: dùng `tupn` (gõ `/tupn`).

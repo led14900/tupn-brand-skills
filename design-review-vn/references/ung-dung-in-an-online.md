@@ -33,7 +33,7 @@
 
 ## Bao bì
 
-Số liệu tham khảo do TUPN tổng hợp (nên kiểm chứng trước khi trích dẫn cho khách): khoảng 60% người tiêu dùng quyết định mua tại điểm bán mà không chuẩn bị trước và khoảng 70% chọn sản phẩm vì bao bì.
+Nhiều người chỉ quyết định mua khi đã đứng trước kệ, và bao bì là thứ họ nhìn thấy đầu tiên.
 
 1. **Phân cấp nhiều mặt:** bao bì có nhiều mặt nên thông tin phân bổ theo không gian. Mặt chính: tên nhãn hiệu + loại sản phẩm + một hình nổi bật + vài thông tin đặc tính ngắn. Mặt phụ: thành phần, định lượng, hướng dẫn… cần gọn, căn gióng chặt.
 2. **Điều cấm kỵ:** để khách hiểu nhầm loại sản phẩm (ví dụ nước rửa bát trông như nước ép trái cây).

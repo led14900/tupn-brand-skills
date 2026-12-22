@@ -59,7 +59,7 @@ Logo là dấu hiệu nhận diện đặc thù và đơn giản, như chữ ký
 ## 2. Màu sắc
 
 ### Vai trò
-Màu là giao tiếp phi ngôn ngữ, đơn giản và dễ tạo cảm xúc hơn logo. Số liệu tham khảo do TUPN tổng hợp (nên kiểm chứng trước khi trích dẫn cho khách): màu tăng nhận diện thương hiệu tới 80% (Loyola University Maryland); 84,7% người được hỏi cho màu là lý do đầu tiên mua; ~90% đánh giá ban đầu về sản phẩm dựa trên màu; quảng cáo màu tăng lượng người đọc tới 40%. Trong các thương hiệu hàng đầu thế giới: xanh dương nhiều nhất (~33%), đỏ (~29%); khoảng 95% chỉ dùng 1–2 màu nhận diện.
+Màu là giao tiếp phi ngôn ngữ, đơn giản và dễ tạo cảm xúc hơn logo. Dùng nhất quán, màu giúp khách nhận ra thương hiệu trước khi đọc tên và ảnh hưởng tới ấn tượng đầu về sản phẩm. Các thương hiệu lớn hay dùng xanh dương và đỏ, phần nhiều chỉ giữ 1–2 màu nhận diện.
 
 Màu thương hiệu có thể là một màu, một cặp, hay một dải nhiều màu (ví dụ một hãng công nghệ dùng bốn màu theo thứ tự "phá luật" để nói sự năng động). Đi ngược quy ước ngành (rau sạch không dùng xanh) vẫn được, nhưng tốn thời gian thuyết phục thị trường hơn.
 

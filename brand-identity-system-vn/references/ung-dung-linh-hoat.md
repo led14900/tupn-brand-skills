@@ -20,6 +20,7 @@ Tuân thủ quy tắc không có nghĩa là áp dụng cứng nhắc. Nhiều y�
 | Viral video | lồng thương hiệu qua hình ảnh sản phẩm/kết quả (mái tóc, nụ cười…) thay vì logo | khách né nội dung quảng cáo lộ liễu |
 | Ảnh thương hiệu | chọn "nước ảnh" hợp tông màu nhận diện | nhận diện qua màu ảnh |
 | Tết, Giáng sinh, sinh nhật thương hiệu | thay áo ngắn hạn: thêm biểu tượng/texture lễ hội vào logo; phối màu lễ hội (đỏ Tết, xanh thông Noel, vàng ánh kim) với màu/họa tiết nhận diện | tạo không khí, vẫn giữ dấu ấn cốt lõi |
+| Đồng thương hiệu, nhiều logo trên một ấn phẩm | xác định ai là chính; logo ngang hàng thì cân theo kích thước quang học, cách nhau ít nhất một vùng an toàn; dải logo quá nhiều màu thì dùng bản đơn sắc | thứ bậc rõ, không logo nào lấn logo nào |
 | Tài chính, ngân hàng | tuân thủ chặt quy tắc vị trí, kích thước logo, tỉ lệ màu, họa tiết | ngành cần chuẩn chỉnh, tin cậy |
 
 ## Mức tối thiểu cần quy chuẩn

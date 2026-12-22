@@ -98,7 +98,7 @@ Font viết tay/trang trí đặt thành đoạn dài sẽ quấn nét vào nhau
 
 **Cảm nhận màu là chủ quan:** cùng màu đỏ, người nghĩ tình yêu, người nghĩ chiến tranh; môi trường sống và trải nghiệm chi phối. Nhưng có những quy ước ngành hình thành theo thời gian.
 
-**Màu ngành phổ biến (Việt Nam):** cà phê → nâu (cam, đen); rau sạch, nông nghiệp → xanh lá; đồ ăn nhanh → đỏ, vàng; giáo dục, xuất bản → xanh dương; ngân hàng → đỏ và xanh dương (khoảng 70% ngân hàng VN — số liệu tham khảo do TUPN tổng hợp).
+**Màu ngành phổ biến (Việt Nam):** cà phê → nâu (cam, đen); rau sạch, nông nghiệp → xanh lá; đồ ăn nhanh → đỏ, vàng; giáo dục, xuất bản → xanh dương; ngân hàng → đỏ và xanh dương.
 
 **Ba cách chọn màu thương hiệu:**
 1. *Theo màu phổ biến của ngành*: dễ, nhanh, nhưng khó tạo dấu ấn.
@@ -145,7 +145,7 @@ Văn hóa: đỏ ở VN/Trung Quốc là may mắn; ở Nam Phi gợi tang tóc;
 
 ## 8. Nhận diện và đồng bộ
 
-**Vì sao:** Mỗi ngày người thành thị tiếp nhận hàng nghìn thông điệp marketing; khách cần tiếp xúc nhiều lần (con số hay được dẫn là trung bình 17 lần — số liệu tham khảo do TUPN tổng hợp) mới mua. Mỗi lần gặp mà thông điệp và hình ảnh khác nhau, khách nhầm với đối thủ hoặc tưởng thương hiệu mới. Thứ quen thuộc tạo tin cậy.
+**Vì sao:** Mỗi ngày người thành thị tiếp nhận hàng nghìn thông điệp marketing; khách cần tiếp xúc nhiều lần mới mua. Mỗi lần gặp mà thông điệp và hình ảnh khác nhau, khách nhầm với đối thủ hoặc tưởng thương hiệu mới. Thứ quen thuộc tạo tin cậy.
 
 **Đồng bộ ở 5 lớp:**
 - *Thông điệp*: một thông điệp chính xuyên suốt mọi kênh và ấn phẩm; ngôn ngữ quy chuẩn.

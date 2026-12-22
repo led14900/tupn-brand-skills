@@ -26,7 +26,7 @@ Tổng hợp các yếu tố **nhìn thấy và cảm thấy** được xây d�
 
 ## Cơ chế não bộ ghi nhớ
 
-1. **Trí nhớ tạm thời:** con người tiếp nhận lượng thông tin khổng lồ mỗi ngày (một nghiên cứu của UC San Diego thường được dẫn: ~105.000 từ, ~34GB thông tin — số liệu tham khảo do TUPN tổng hợp). Hình ảnh, màu sắc nổi bật, khác biệt là cách lọt vào trí nhớ tạm. Ấn tượng giai đoạn này mơ hồ: đẹp, bắt mắt.
+1. **Trí nhớ tạm thời:** con người tiếp nhận lượng thông tin khổng lồ mỗi ngày. Hình ảnh, màu sắc nổi bật, khác biệt là cách lọt vào trí nhớ tạm. Ấn tượng giai đoạn này mơ hồ: đẹp, bắt mắt.
 2. **Trí nhớ sâu hơn:** khi HTND xuất hiện **lặp lại** và kích thích sự chú ý, khách tập trung vào một nét tính cách cụ thể. Lúc này thương hiệu có vị trí trong tâm trí và bắt đầu tác động tới quyết định mua.
 
 Hệ quả thực hành: nhất quán quan trọng hơn sáng tạo từng ấn phẩm; mỗi lần đổi màu, đổi logo tùy hứng là xóa bớt dấu đã ghi.

@@ -52,7 +52,7 @@ Hình và màu gây ấn tượng tức thì; chữ buộc người xem đọc �
 | Viết tay | tự nhiên, thân thiện, hơi hoài cổ, thủ thỉ tâm tình | thủ công, tỉ mỉ; làm điểm nhấn hoặc thông điệp ngắn |
 | Trang trí | gây chú ý, nhiều biến tấu, dùng điều độ | điểm nhấn chữ logo (nước ngọt dùng script Spencerian cho logo, nhưng nội dung dùng sans) |
 
-Số liệu tham khảo do TUPN tổng hợp về kiểu chữ nhận diện của các thương hiệu thế giới: chữ không chân chiếm phần lớn nhất (~63%).
+Trong các thương hiệu lớn, chữ không chân là kiểu hay gặp nhất.
 
 ### Quản trị chữ
 - **Đồng bộ:** mỗi thương hiệu giới hạn 1–2 kiểu chữ; quy định một typeface chính (có sẵn, chỉnh từ có sẵn, hoặc thiết kế riêng) với quy định dùng (in hoa/đậm cho tiêu đề, thường/nghiêng cho nội dung). Thêm **font cơ bản thay thế** khi font nhận diện không dùng được (PowerPoint, email) hoặc cho văn bản chính thống (hợp đồng, biên bản, giấy phép).

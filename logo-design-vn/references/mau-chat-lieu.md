@@ -68,7 +68,7 @@ Sàn 4,5:1 áp cho chữ thường; chữ lớn (từ khoảng 18 pt, hoặc 14 
 
 ## Luật
 
-- 1–2 màu chính, 1 màu nhấn; symbol + wordmark tối đa 4 màu, tốt nhất 3. (Số liệu tham khảo do TUPN tổng hợp: ~95% thương hiệu hàng đầu chỉ dùng 1–2 màu nhận diện.)
+- 1–2 màu chính, 1 màu nhấn; symbol + wordmark tối đa 4 màu, tốt nhất 3. Phần nhiều thương hiệu lớn chỉ dùng 1–2 màu nhận diện.
 - Không gradient trang trí, bóng đổ, ánh kim, glow trong logo chính.
 - Logo phải đứng được ở **một màu**: không hình nào chỉ phân biệt nhờ màu; hai mảng khác màu sát nhau cần khe thở hoặc khoét evenodd.
 - Đỏ + vàng là màu quốc kỳ: đỏ trên vàng hay sao vàng trên đỏ dễ đọc thành biểu tượng quốc gia — dùng có chủ ý.

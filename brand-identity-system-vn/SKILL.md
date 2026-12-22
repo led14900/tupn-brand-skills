@@ -1,6 +1,6 @@
 ---
 name: brand-identity-system-vn
-description: Rà soát (audit), dựng khung và quản trị hệ thống nhận diện thương hiệu qua 6 yếu tố — logo, màu sắc, họa tiết (đặc thù) và hình ảnh, chữ, bố cục (bổ trợ) — trên NHIỀU điểm chạm; tư vấn tình huống ứng dụng linh hoạt (tài trợ, đồng thương hiệu, bỏ logo, thay áo lễ hội, thương hiệu mẹ – con); lập kế hoạch quản trị và lộ trình đổi mới nhận diện (rebrand). Dùng khi người dùng nói "bộ nhận diện thương hiệu", "hệ thống nhận diện", "brand identity", "brand audit", "audit nhận diện", "các ấn phẩm có đồng bộ không", "điểm chạm thương hiệu", "quản trị thương hiệu", "logo đặt ở đâu", "tài trợ dùng logo bản nào", "thương hiệu con dùng logo mẹ thế nào", "có nên đổi logo", "rebrand", "làm mới nhận diện", "chuyển sang nhận diện mới", kể cả khi họ chỉ gửi vài ấn phẩm khác loại và hỏi "nhìn có ra một thương hiệu không". Không dùng để vẽ hay chấm logo (dùng logo-design-vn); viết tài liệu guideline (dùng brand-guideline-vn); góp ý một ấn phẩm đơn lẻ (dùng design-review-vn).
+description: Rà soát, dựng khung, quản trị hệ thống nhận diện thương hiệu trên NHIỀU điểm chạm. Dùng khi người dùng nói "bộ nhận diện thương hiệu", "brand audit", "các ấn phẩm có đồng bộ không", "logo đặt ở đâu", "tài trợ dùng logo bản nào", "thương hiệu con", "có nên đổi logo", "rebrand", "làm mới nhận diện". Không dùng để vẽ logo (logo-design-vn), viết tài liệu guideline (brand-guideline-vn), góp ý một ấn phẩm (design-review-vn).
 ---
 
 # Hệ thống nhận diện thương hiệu
@@ -38,7 +38,7 @@ Người dùng chỉ gửi **một** ấn phẩm và hỏi đẹp/xấu: đó l�
    - Dưới ba mẫu hoặc chỉ một nhóm điểm chạm: vẫn làm, nhưng gọi là "rà soát sơ bộ" và liệt kê điểm chạm cần xin thêm.
    - Chỉ có ảnh chụp màn hình/ảnh điện thoại: không kết luận về sắc độ màu in, chất liệu, kích thước thật — ghi vào "Chưa kiểm được".
 2. **Lập bảng** điểm chạm × 6 yếu tố. Mỗi ô: Đúng / Lệch nhẹ / Sai / – (không áp dụng) / ? (không đủ dữ kiện). Mỗi ô khác "Đúng" kèm vài chữ lý do.
-3. **Soi từng yếu tố** theo checklist trong `references/audit-checklist.md` (tóm tắt bên dưới).
+3. **Soi từng yếu tố** theo checklist trong `references/audit-checklist.md`; mục nào không có dữ liệu thì ghi "chưa kiểm".
 4. **Xếp mức lỗi** (thang dùng chung cả bộ skill):
    - **Nặng** — vi phạm yếu tố đặc thù (méo logo, sai phiên bản theo nền, sai màu chính, logo dưới cỡ tối thiểu) hoặc sai lệch khiến khách có thể tưởng là thương hiệu khác; chữ Việt lệch font trên ấn phẩm quy chuẩn.
    - **Vừa** — lệch yếu tố bổ trợ ở ấn phẩm quy chuẩn (văn phòng phẩm, website, profile): sai font, bố cục mỗi nơi một kiểu, ảnh khác tinh thần.
@@ -46,15 +46,6 @@ Người dùng chỉ gửi **một** ấn phẩm và hỏi đẹp/xấu: đó l�
    - *Linh hoạt có chủ đích* ở ấn phẩm chiến dịch không phải lỗi nếu còn ít nhất một tín hiệu nhận diện mạnh.
 5. **Tìm nguyên nhân gốc:** lỗi lặp ở nhiều điểm chạm thường do thiếu quy chuẩn, thiếu file gốc, thiếu người duyệt, hoặc đối tác tự làm — sửa gốc trước khi sửa từng ấn phẩm.
 6. **Báo cáo** theo mẫu bên dưới; kế hoạch sửa xếp theo: lỗi Nặng ở điểm chạm nhiều người thấy nhất và rẻ nhất để sửa (số, file mẫu) → điểm chạm tốn kém (biển hiệu, bao bì: sửa khi tái sản xuất) → bổ sung quy chuẩn còn thiếu.
-
-### Checklist rút gọn
-
-- **Logo:** toàn vẹn (đúng tỉ lệ, không co kéo; trên kích thước tối thiểu; giữ vùng an toàn) — nhất quán (đúng phiên bản theo nền; vị trí quy chuẩn) — thi công (âm/dương/đơn sắc hợp chất liệu) — bảo hộ (đã đăng ký nhãn hiệu? theo dõi nhái? gia hạn 10 năm/lần).
-- **Màu:** đúng màu chính ở mọi điểm chạm — đúng thông số theo hệ màu (CMYK in, RGB/HEX màn hình) — tỉ lệ chính/phụ/nhấn (~60/30/10) — màu phụ trợ dùng có kế hoạch — không trùng lẫn đối thủ — hợp văn hóa thị trường.
-- **Họa tiết:** đúng vị trí, kích thước, tần suất — hài hòa, không lấn át — hỗ trợ điều hướng thay vì gây nhiễu.
-- **Hình ảnh:** đúng thông điệp — nhất quán phong cách (minh họa: cách thể hiện, hiệu ứng, màu; ảnh chụp: chủ đề/tinh thần, bố cục, màu ảnh) — "nháy" màu thương hiệu trong ảnh.
-- **Chữ:** đúng typeface chính tại điểm chạm quy chuẩn — đúng vai (tiêu đề/khẩu hiệu/nội dung) — đúng quy cách (cỡ, giãn dòng, giãn chữ, căn) — có font thay thế cho nền tảng không hỗ trợ — chữ Việt đủ dấu, không lệch font, dấu không bị cắt.
-- **Bố cục:** phân cấp rõ — vị trí và kích thước logo, tiêu đề, họa tiết nhất quán trong bộ ấn phẩm — template cho ấn phẩm quy chuẩn, bố cục cơ bản linh hoạt cho ấn phẩm chiến dịch.
 
 ## Mẫu báo cáo Audit
 
@@ -106,16 +97,9 @@ Chi tiết, mẫu bảng và checklist ở `references/quan-tri-va-chuyen-doi.md
 - **Quản trị:** một đầu mối chịu trách nhiệm; kho file gốc duy nhất; quy trình duyệt trước in/đăng theo mức rủi ro của ấn phẩm; bộ mẫu dùng sẵn cho người không phải designer; phổ biến quy chuẩn cho nội bộ và đối tác; rà soát định kỳ.
 - **Đổi mới:** trước hết xác định vấn đề thật (lỗi thời, tái định vị, mở rộng/đổi tên, sáp nhập); chọn mức nhẹ nhất giải quyết được vấn đề (làm tươi → tiến hóa → thay mới); giữ lại tài sản khách đã nhớ; kiểm kê điểm chạm rồi chuyển theo đợt, có thời gian song hành và ngày khai tử bản cũ.
 
-## Ứng dụng linh hoạt (tóm tắt — chi tiết ở `references/ung-dung-linh-hoat.md`)
+## Ứng dụng linh hoạt
 
-- **Văn phòng phẩm** là nơi áp dụng đầy đủ và chặt nhất (nhấn vào thông tin, chuyên nghiệp, niềm tin).
-- **Chỉ dùng logo** khi: tổ chức phi lợi nhuận mỗi chiến dịch một màu/font; tài trợ (chọn bản âm/dương/đơn sắc theo nền của chương trình để nổi giữa nhiều logo); thương hiệu mẹ đa nhánh ký tên trên sản phẩm con.
-- **Logo rút gọn** (bỏ chữ, giữ biểu tượng) chỉ khi biểu tượng đã quen thuộc qua thời gian dài.
-- **Không cần logo** khi các yếu tố khác đủ mạnh (màu, đường cong, họa tiết, font) hoặc sản phẩm trên ảnh đã mang logo; họa tiết tách từ logo + font nhận diện vẫn đủ để nhận ra.
-- **Kết hợp linh hoạt:** tối thiểu quy chuẩn logo, màu, chữ; tài chính ngân hàng nên tuân thủ chặt; TVC có thể nhắc thương hiệu bằng trang phục màu nhận diện hoặc tông màu phim; viral nên lồng thương hiệu qua hình ảnh sản phẩm thay vì logo.
-- **Thay áo ngắn hạn** (Tết, Giáng sinh, sinh nhật thương hiệu): thêm biểu tượng, texture, màu lễ hội kết hợp màu/họa tiết nhận diện — giữ dấu ấn cốt lõi.
-- **Đồng thương hiệu, nhiều logo trên một ấn phẩm:** xác định ai là chính; các logo ngang hàng cân theo kích thước quang học, cách nhau ít nhất một vùng an toàn; dùng bản đơn sắc khi dải logo quá nhiều màu.
-- **Đổi logo thật sự** chỉ khi: lỗi thời (khác với kinh điển), mở rộng/đổi tên dòng sản phẩm, sáp nhập (giữ yếu tố quen thuộc của bên cũ). Cần lộ trình chuyển đổi để khách quen dần (`references/quan-tri-va-chuyen-doi.md`).
+Đọc bảng tình huống trong `references/ung-dung-linh-hoat.md` (văn phòng phẩm, tài trợ, đồng thương hiệu, rút gọn hoặc bỏ logo, TVC, lễ hội, tài chính) trước khi trả lời. Ba câu quyết định: ấn phẩm là quy chuẩn hay chiến dịch; phá quy chuẩn có giúp thông điệp rõ hơn không; sau khi phá còn ít nhất một tín hiệu nhận diện mạnh không.
 
 ## Nguyên tắc khi tư vấn
 
@@ -139,6 +123,4 @@ Chi tiết, mẫu bảng và checklist ở `references/quan-tri-va-chuyen-doi.md
 | Thương hiệu B2B, công nghiệp, dự án; tài liệu song ngữ; nhiều logo đối tác | `references/b2b-cong-nghiep-song-ngu.md` |
 
 ---
-Thuộc bộ TUPN. Việc trải nhiều mảng (ví dụ logo + guideline + kiểm ấn phẩm, hoặc làm thương hiệu trọn gói) thì dùng skill điều phối `tupn` (gõ `/tupn`).
-
-Bộ skill TUPN — tác giả Phạm Ngọc Tú (SĐT/Zalo 0915451313 · led14900@gmail.com).
+Thuộc bộ TUPN, tác giả Phạm Ngọc Tú (SĐT/Zalo 0915451313 · led14900@gmail.com). Việc trải nhiều mảng: dùng `tupn` (gõ `/tupn`).

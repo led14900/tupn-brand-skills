@@ -1,6 +1,6 @@
 ---
 name: tupn
-description: Cổng điều phối của bộ skill TUPN về thiết kế và nhận diện thương hiệu. Nhận diện yêu cầu rồi chuyển đúng sang design-review-vn (thẩm định một ấn phẩm), brand-identity-system-vn (đồng bộ nhiều điểm chạm, quản trị, đổi mới nhận diện), logo-design-vn (thiết kế hoặc phê bình logo) hay brand-guideline-vn (soạn cẩm nang nhận diện); nối nhiều skill thành quy trình trọn gói cho dự án thương hiệu mới, rebrand hay chuẩn bị chiến dịch; gọi /tupn không kèm gì thì hiện menu. Dùng khi người dùng gõ /tupn hoặc tupn, hỏi "bộ skill TUPN làm được gì", "bắt đầu từ đâu", "làm thương hiệu từ đầu", "xây dựng thương hiệu trọn gói", "rebrand toàn bộ", hoặc yêu cầu chạm nhiều việc cùng lúc như logo kèm guideline kèm kiểm tra ấn phẩm. Việc rõ một mảng thì dùng thẳng skill con.
+description: Cổng điều phối bộ skill TUPN về thiết kế và nhận diện thương hiệu: chọn đúng skill con hoặc nối nhiều skill thành quy trình trọn gói. Dùng khi người dùng gõ "/tupn", hỏi "bộ skill TUPN làm được gì", "bắt đầu từ đâu", "làm thương hiệu từ đầu", "rebrand toàn bộ", hoặc một yêu cầu chạm nhiều việc (logo kèm guideline kèm kiểm tra ấn phẩm). Việc rõ một mảng thì dùng thẳng skill con.
 ---
 
 # TUPN — cổng điều phối bộ skill thương hiệu

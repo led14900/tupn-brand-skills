@@ -2,6 +2,14 @@
 
 Tác giả: Phạm Ngọc Tú — SĐT/Zalo: 0915451313 — Email: led14900@gmail.com
 
+## 1.3.0
+
+- Mô tả 5 skill rút còn khoảng 400 ký tự (trước 760–1.000), giữ các câu gọi hay dùng; phần này được nạp vào mọi cuộc trò chuyện.
+- **brand-identity-system-vn:** bỏ checklist và bảng ứng dụng linh hoạt lặp lại trong SKILL.md, chỉ còn ở references; bổ sung dòng đồng thương hiệu vào bảng tình huống.
+- **design-review-vn:** bỏ bảng loại đầu vào lặp lại với `references/tinh-huong-dau-vao.md`.
+- Bỏ các số liệu thống kê không có nguồn dẫn được (17 lần, 80%, 84,7%, 105.000 từ…), giữ ý chính.
+- Dòng cuối mỗi skill con gộp còn một dòng.
+
 ## 1.2.1
 
 - **Sửa sai chuyên môn:** bỏ mốc "màu in lệch 20% là chấp nhận được"; dùng ΔE so với mẫu chuẩn, ngưỡng chốt với nhà in.

@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img alt="version" src="https://img.shields.io/badge/version-1.2.1-8A4521">
+  <img alt="version" src="https://img.shields.io/badge/version-1.3.0-8A4521">
   <img alt="skills" src="https://img.shields.io/badge/skills-5-2E3A5C">
   <img alt="language" src="https://img.shields.io/badge/ngôn_ngữ-Tiếng_Việt-3F6B4F">
   <img alt="standard" src="https://img.shields.io/badge/chuẩn-SKILL.md-C98A2E">
@@ -161,5 +161,4 @@ SĐT/Zalo: **0915451313** · Email: **led14900@gmail.com**
 
 - Bộ skill do TUPN tổng hợp và biên soạn thành quy trình cho agent.
 - Quy trình thiết kế logo Việt, bảng màu chất liệu, bài thử, hướng dẫn lấy logo thật và `text_to_path.py` phỏng theo dự án mã nguồn mở **[vnlogos](https://github.com/RinNguyens/vnlogos)** — giấy phép MIT, © Nguyễn Văn Rin; bản giấy phép kèm tại `logo-design-vn/LICENSE-vnlogos.txt` (giữ file này khi chia sẻ lại). Logo ngân hàng/thương hiệu trong vnlogos vẫn là nhãn hiệu của chủ sở hữu.
-- Số liệu thống kê trong references là số liệu tham khảo do TUPN tổng hợp; nên kiểm chứng trước khi trích dẫn cho khách hàng.
 - Thông tin về nhãn hiệu/bảo hộ chỉ mang tính tham khảo, không phải tư vấn pháp lý.

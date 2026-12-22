@@ -1,4 +1,4 @@
-# KIẾN THỨC GỘP — Bộ skill Thiết kế & Nhận diện thương hiệu TUPN (v1.2.1)
+# KIẾN THỨC GỘP — Bộ skill Thiết kế & Nhận diện thương hiệu TUPN (v1.3.0)
 
 Tác giả: Phạm Ngọc Tú — SĐT/Zalo: 0915451313 — Email: led14900@gmail.com
 
@@ -140,17 +140,7 @@ Thiếu bối cảnh mà người dùng không trả lời: suy ra mục tiêu v
 
 ##### Đầu vào không phải một ảnh rõ nét
 
-Cách xử lý chi tiết ở `references/tinh-huong-dau-vao.md`. Tóm tắt:
-
-| Đầu vào | Làm gì |
-|---|---|
-| Chỉ có mô tả bằng lời | thẩm định phần suy ra được (thứ bậc thông tin, lượng chữ, lựa chọn font/màu theo mô tả); nói rõ chưa nhìn thấy thiết kế; xin ảnh |
-| Ảnh nhỏ, mờ, chụp lệch | chấm phân cấp, bố cục, màu; không kết luận về chữ nhỏ, chất lượng ảnh, căn gióng tinh; ghi vào "Chưa kiểm được" |
-| PDF/tài liệu nhiều trang (profile, brochure, hồ sơ năng lực, slide) | chấm nhịp cả tập trước (bìa, lưới, hệ tiêu đề, độ lặp lại), rồi soi kỹ bìa + 2–3 trang tiêu biểu + trang yếu nhất; ghi số trang cho mỗi nhận xét |
-| Ảnh chụp website, landing page | thêm kiểm màn hình đầu tiên, nút kêu gọi hành động, bản di động; không phán về tốc độ hay tương tác |
-| Carousel, bộ bài đăng | chấm ảnh đầu (có giữ người lướt không), mạch chuyện giữa các ảnh, ảnh cuối (lời kêu gọi), độ đồng bộ cả bộ |
-| Storyboard, khung hình video/TVC | chấm 3 giây đầu, chữ trên hình, vùng an toàn của nền tảng, lúc và cách thương hiệu xuất hiện; không phán về nhịp dựng, âm thanh nếu chưa xem video |
-| Tài liệu song ngữ Việt–Anh | thêm kiểm thứ bậc hai ngôn ngữ và dấu tiếng Việt (`references/chu-viet-de-doc.md`) |
+Mô tả bằng lời, ảnh mờ, tài liệu nhiều trang, ảnh chụp website, carousel, storyboard, ấn phẩm B2B hay song ngữ: đọc mục tương ứng trong `references/tinh-huong-dau-vao.md` trước khi chấm. Luật chung: chấm phần nhìn được, phần không nhìn được ghi vào "Chưa kiểm được", xin đúng thứ còn thiếu bằng một câu; tài liệu nhiều trang thì mỗi nhận xét kèm số trang.
 
 ##### 1. Ấn tượng 5 giây
 
@@ -240,7 +230,7 @@ Người dùng chỉ hỏi nhanh ("ổn không?") thì trả lời gọn: kết 
 - Tương phản chữ/nền ước lượng bằng mắt là ước lượng; có mã màu và công cụ thì đo (chữ thường cần khoảng 4,5:1, chữ lớn 3:1).
 - Không tự nhận đã "đối chiếu guideline" nếu người dùng chưa đưa guideline; khi đó chỉ nhận xét tính nhất quán nội tại.
 - Ý nghĩa màu sắc phụ thuộc văn hóa và trải nghiệm cá nhân; bảng ý nghĩa màu là gợi ý, không phải luật.
-- Các con số thống kê trong tài liệu tham khảo là số liệu tham khảo do TUPN tổng hợp; trước khi đưa vào báo cáo cho khách, kiểm chứng lại và ghi nguồn gốc, đừng trình bày như sự thật đã kiểm chứng.
+- Không đưa số liệu thị trường, tỉ lệ phần trăm vào báo cáo nếu không có nguồn dẫn được.
 
 #### Tài liệu kèm theo
 
@@ -255,9 +245,7 @@ Người dùng chỉ hỏi nhanh ("ổn không?") thì trả lời gọn: kết 
 | Ví dụ thẩm định mẫu (lỗi điển hình, cách sửa, một báo cáo điền đủ) | `references/vi-du-tham-dinh.md` |
 
 ---
-Thuộc bộ TUPN. Việc trải nhiều mảng (ví dụ logo + guideline + kiểm ấn phẩm, hoặc làm thương hiệu trọn gói) thì dùng skill điều phối `tupn` (gõ `/tupn`).
-
-Bộ skill TUPN — tác giả Phạm Ngọc Tú (SĐT/Zalo 0915451313 · led14900@gmail.com).
+Thuộc bộ TUPN, tác giả Phạm Ngọc Tú (SĐT/Zalo 0915451313 · led14900@gmail.com). Việc trải nhiều mảng: dùng `tupn` (gõ `/tupn`).
 
 
 ---
@@ -415,7 +403,7 @@ Font viết tay/trang trí đặt thành đoạn dài sẽ quấn nét vào nhau
 
 **Cảm nhận màu là chủ quan:** cùng màu đỏ, người nghĩ tình yêu, người nghĩ chiến tranh; môi trường sống và trải nghiệm chi phối. Nhưng có những quy ước ngành hình thành theo thời gian.
 
-**Màu ngành phổ biến (Việt Nam):** cà phê → nâu (cam, đen); rau sạch, nông nghiệp → xanh lá; đồ ăn nhanh → đỏ, vàng; giáo dục, xuất bản → xanh dương; ngân hàng → đỏ và xanh dương (khoảng 70% ngân hàng VN — số liệu tham khảo do TUPN tổng hợp).
+**Màu ngành phổ biến (Việt Nam):** cà phê → nâu (cam, đen); rau sạch, nông nghiệp → xanh lá; đồ ăn nhanh → đỏ, vàng; giáo dục, xuất bản → xanh dương; ngân hàng → đỏ và xanh dương.
 
 **Ba cách chọn màu thương hiệu:**
 1. *Theo màu phổ biến của ngành*: dễ, nhanh, nhưng khó tạo dấu ấn.
@@ -462,7 +450,7 @@ Văn hóa: đỏ ở VN/Trung Quốc là may mắn; ở Nam Phi gợi tang tóc;
 
 #### 8. Nhận diện và đồng bộ
 
-**Vì sao:** Mỗi ngày người thành thị tiếp nhận hàng nghìn thông điệp marketing; khách cần tiếp xúc nhiều lần (con số hay được dẫn là trung bình 17 lần — số liệu tham khảo do TUPN tổng hợp) mới mua. Mỗi lần gặp mà thông điệp và hình ảnh khác nhau, khách nhầm với đối thủ hoặc tưởng thương hiệu mới. Thứ quen thuộc tạo tin cậy.
+**Vì sao:** Mỗi ngày người thành thị tiếp nhận hàng nghìn thông điệp marketing; khách cần tiếp xúc nhiều lần mới mua. Mỗi lần gặp mà thông điệp và hình ảnh khác nhau, khách nhầm với đối thủ hoặc tưởng thương hiệu mới. Thứ quen thuộc tạo tin cậy.
 
 **Đồng bộ ở 5 lớp:**
 - *Thông điệp*: một thông điệp chính xuyên suốt mọi kênh và ấn phẩm; ngôn ngữ quy chuẩn.
@@ -836,7 +824,7 @@ Giữ nguyên khung nhưng nói bằng thuật ngữ nghề (lưới, leading, t
 
 #### Bao bì
 
-Số liệu tham khảo do TUPN tổng hợp (nên kiểm chứng trước khi trích dẫn cho khách): khoảng 60% người tiêu dùng quyết định mua tại điểm bán mà không chuẩn bị trước và khoảng 70% chọn sản phẩm vì bao bì.
+Nhiều người chỉ quyết định mua khi đã đứng trước kệ, và bao bì là thứ họ nhìn thấy đầu tiên.
 
 1. **Phân cấp nhiều mặt:** bao bì có nhiều mặt nên thông tin phân bổ theo không gian. Mặt chính: tên nhãn hiệu + loại sản phẩm + một hình nổi bật + vài thông tin đặc tính ngắn. Mặt phụ: thành phần, định lượng, hướng dẫn… cần gọn, căn gióng chặt.
 2. **Điều cấm kỵ:** để khách hiểu nhầm loại sản phẩm (ví dụ nước rửa bát trông như nước ép trái cây).
@@ -1020,7 +1008,7 @@ Người dùng chỉ gửi **một** ấn phẩm và hỏi đẹp/xấu: đó l�
    - Dưới ba mẫu hoặc chỉ một nhóm điểm chạm: vẫn làm, nhưng gọi là "rà soát sơ bộ" và liệt kê điểm chạm cần xin thêm.
    - Chỉ có ảnh chụp màn hình/ảnh điện thoại: không kết luận về sắc độ màu in, chất liệu, kích thước thật — ghi vào "Chưa kiểm được".
 2. **Lập bảng** điểm chạm × 6 yếu tố. Mỗi ô: Đúng / Lệch nhẹ / Sai / – (không áp dụng) / ? (không đủ dữ kiện). Mỗi ô khác "Đúng" kèm vài chữ lý do.
-3. **Soi từng yếu tố** theo checklist trong `references/audit-checklist.md` (tóm tắt bên dưới).
+3. **Soi từng yếu tố** theo checklist trong `references/audit-checklist.md`; mục nào không có dữ liệu thì ghi "chưa kiểm".
 4. **Xếp mức lỗi** (thang dùng chung cả bộ skill):
    - **Nặng** — vi phạm yếu tố đặc thù (méo logo, sai phiên bản theo nền, sai màu chính, logo dưới cỡ tối thiểu) hoặc sai lệch khiến khách có thể tưởng là thương hiệu khác; chữ Việt lệch font trên ấn phẩm quy chuẩn.
    - **Vừa** — lệch yếu tố bổ trợ ở ấn phẩm quy chuẩn (văn phòng phẩm, website, profile): sai font, bố cục mỗi nơi một kiểu, ảnh khác tinh thần.
@@ -1028,15 +1016,6 @@ Người dùng chỉ gửi **một** ấn phẩm và hỏi đẹp/xấu: đó l�
    - *Linh hoạt có chủ đích* ở ấn phẩm chiến dịch không phải lỗi nếu còn ít nhất một tín hiệu nhận diện mạnh.
 5. **Tìm nguyên nhân gốc:** lỗi lặp ở nhiều điểm chạm thường do thiếu quy chuẩn, thiếu file gốc, thiếu người duyệt, hoặc đối tác tự làm — sửa gốc trước khi sửa từng ấn phẩm.
 6. **Báo cáo** theo mẫu bên dưới; kế hoạch sửa xếp theo: lỗi Nặng ở điểm chạm nhiều người thấy nhất và rẻ nhất để sửa (số, file mẫu) → điểm chạm tốn kém (biển hiệu, bao bì: sửa khi tái sản xuất) → bổ sung quy chuẩn còn thiếu.
-
-##### Checklist rút gọn
-
-- **Logo:** toàn vẹn (đúng tỉ lệ, không co kéo; trên kích thước tối thiểu; giữ vùng an toàn) — nhất quán (đúng phiên bản theo nền; vị trí quy chuẩn) — thi công (âm/dương/đơn sắc hợp chất liệu) — bảo hộ (đã đăng ký nhãn hiệu? theo dõi nhái? gia hạn 10 năm/lần).
-- **Màu:** đúng màu chính ở mọi điểm chạm — đúng thông số theo hệ màu (CMYK in, RGB/HEX màn hình) — tỉ lệ chính/phụ/nhấn (~60/30/10) — màu phụ trợ dùng có kế hoạch — không trùng lẫn đối thủ — hợp văn hóa thị trường.
-- **Họa tiết:** đúng vị trí, kích thước, tần suất — hài hòa, không lấn át — hỗ trợ điều hướng thay vì gây nhiễu.
-- **Hình ảnh:** đúng thông điệp — nhất quán phong cách (minh họa: cách thể hiện, hiệu ứng, màu; ảnh chụp: chủ đề/tinh thần, bố cục, màu ảnh) — "nháy" màu thương hiệu trong ảnh.
-- **Chữ:** đúng typeface chính tại điểm chạm quy chuẩn — đúng vai (tiêu đề/khẩu hiệu/nội dung) — đúng quy cách (cỡ, giãn dòng, giãn chữ, căn) — có font thay thế cho nền tảng không hỗ trợ — chữ Việt đủ dấu, không lệch font, dấu không bị cắt.
-- **Bố cục:** phân cấp rõ — vị trí và kích thước logo, tiêu đề, họa tiết nhất quán trong bộ ấn phẩm — template cho ấn phẩm quy chuẩn, bố cục cơ bản linh hoạt cho ấn phẩm chiến dịch.
 
 #### Mẫu báo cáo Audit
 
@@ -1088,16 +1067,9 @@ Chi tiết, mẫu bảng và checklist ở `references/quan-tri-va-chuyen-doi.md
 - **Quản trị:** một đầu mối chịu trách nhiệm; kho file gốc duy nhất; quy trình duyệt trước in/đăng theo mức rủi ro của ấn phẩm; bộ mẫu dùng sẵn cho người không phải designer; phổ biến quy chuẩn cho nội bộ và đối tác; rà soát định kỳ.
 - **Đổi mới:** trước hết xác định vấn đề thật (lỗi thời, tái định vị, mở rộng/đổi tên, sáp nhập); chọn mức nhẹ nhất giải quyết được vấn đề (làm tươi → tiến hóa → thay mới); giữ lại tài sản khách đã nhớ; kiểm kê điểm chạm rồi chuyển theo đợt, có thời gian song hành và ngày khai tử bản cũ.
 
-#### Ứng dụng linh hoạt (tóm tắt — chi tiết ở `references/ung-dung-linh-hoat.md`)
+#### Ứng dụng linh hoạt
 
-- **Văn phòng phẩm** là nơi áp dụng đầy đủ và chặt nhất (nhấn vào thông tin, chuyên nghiệp, niềm tin).
-- **Chỉ dùng logo** khi: tổ chức phi lợi nhuận mỗi chiến dịch một màu/font; tài trợ (chọn bản âm/dương/đơn sắc theo nền của chương trình để nổi giữa nhiều logo); thương hiệu mẹ đa nhánh ký tên trên sản phẩm con.
-- **Logo rút gọn** (bỏ chữ, giữ biểu tượng) chỉ khi biểu tượng đã quen thuộc qua thời gian dài.
-- **Không cần logo** khi các yếu tố khác đủ mạnh (màu, đường cong, họa tiết, font) hoặc sản phẩm trên ảnh đã mang logo; họa tiết tách từ logo + font nhận diện vẫn đủ để nhận ra.
-- **Kết hợp linh hoạt:** tối thiểu quy chuẩn logo, màu, chữ; tài chính ngân hàng nên tuân thủ chặt; TVC có thể nhắc thương hiệu bằng trang phục màu nhận diện hoặc tông màu phim; viral nên lồng thương hiệu qua hình ảnh sản phẩm thay vì logo.
-- **Thay áo ngắn hạn** (Tết, Giáng sinh, sinh nhật thương hiệu): thêm biểu tượng, texture, màu lễ hội kết hợp màu/họa tiết nhận diện — giữ dấu ấn cốt lõi.
-- **Đồng thương hiệu, nhiều logo trên một ấn phẩm:** xác định ai là chính; các logo ngang hàng cân theo kích thước quang học, cách nhau ít nhất một vùng an toàn; dùng bản đơn sắc khi dải logo quá nhiều màu.
-- **Đổi logo thật sự** chỉ khi: lỗi thời (khác với kinh điển), mở rộng/đổi tên dòng sản phẩm, sáp nhập (giữ yếu tố quen thuộc của bên cũ). Cần lộ trình chuyển đổi để khách quen dần (`references/quan-tri-va-chuyen-doi.md`).
+Đọc bảng tình huống trong `references/ung-dung-linh-hoat.md` (văn phòng phẩm, tài trợ, đồng thương hiệu, rút gọn hoặc bỏ logo, TVC, lễ hội, tài chính) trước khi trả lời. Ba câu quyết định: ấn phẩm là quy chuẩn hay chiến dịch; phá quy chuẩn có giúp thông điệp rõ hơn không; sau khi phá còn ít nhất một tín hiệu nhận diện mạnh không.
 
 #### Nguyên tắc khi tư vấn
 
@@ -1121,9 +1093,7 @@ Chi tiết, mẫu bảng và checklist ở `references/quan-tri-va-chuyen-doi.md
 | Thương hiệu B2B, công nghiệp, dự án; tài liệu song ngữ; nhiều logo đối tác | `references/b2b-cong-nghiep-song-ngu.md` |
 
 ---
-Thuộc bộ TUPN. Việc trải nhiều mảng (ví dụ logo + guideline + kiểm ấn phẩm, hoặc làm thương hiệu trọn gói) thì dùng skill điều phối `tupn` (gõ `/tupn`).
-
-Bộ skill TUPN — tác giả Phạm Ngọc Tú (SĐT/Zalo 0915451313 · led14900@gmail.com).
+Thuộc bộ TUPN, tác giả Phạm Ngọc Tú (SĐT/Zalo 0915451313 · led14900@gmail.com). Việc trải nhiều mảng: dùng `tupn` (gõ `/tupn`).
 
 
 ---
@@ -1151,13 +1121,13 @@ Mỗi dòng không đạt ghi kèm: điểm chạm nào, mức (Nặng / Vừa /
 - [ ] Không thêm hiệu ứng (bóng, viền, xoay), không đổi màu ngoài bảng, không tách ghép lại
 - [ ] Favicon/app icon dùng bản đơn giản hóa
 - [ ] Thi công trên chất liệu đặc biệt đúng bản âm/dương/đơn sắc
-- [ ] Tình trạng bảo hộ nhãn hiệu (đã đăng ký? thời hạn?) — ghi "chưa kiểm" nếu không có dữ liệu
+- [ ] Tình trạng bảo hộ nhãn hiệu (đã đăng ký? gia hạn 10 năm/lần? có theo dõi nhãn hiệu nhái?) — ghi "chưa kiểm" nếu không có dữ liệu
 
 #### 2. Màu sắc
 - [ ] Màu chính xuất hiện ở mọi điểm chạm
 - [ ] Mã màu đúng hệ (in CMYK, màn hình RGB/HEX)
 - [ ] Bản in thực tế không lệch quá mức chấp nhận (so với mẫu chuẩn)
-- [ ] Tỉ lệ chính/phụ/nhấn hợp lý; màu chính dùng cho thông tin quan trọng
+- [ ] Tỉ lệ chính/phụ/nhấn hợp lý (thường khoảng 60/30/10); màu chính dùng cho thông tin quan trọng
 - [ ] Màu phụ trợ dùng có kế hoạch, không tràn lan
 - [ ] Không lẫn với đối thủ trực tiếp (đặt cạnh nhau để so)
 - [ ] Hợp văn hóa thị trường mục tiêu
@@ -1382,7 +1352,7 @@ Tổng hợp các yếu tố **nhìn thấy và cảm thấy** được xây d�
 
 #### Cơ chế não bộ ghi nhớ
 
-1. **Trí nhớ tạm thời:** con người tiếp nhận lượng thông tin khổng lồ mỗi ngày (một nghiên cứu của UC San Diego thường được dẫn: ~105.000 từ, ~34GB thông tin — số liệu tham khảo do TUPN tổng hợp). Hình ảnh, màu sắc nổi bật, khác biệt là cách lọt vào trí nhớ tạm. Ấn tượng giai đoạn này mơ hồ: đẹp, bắt mắt.
+1. **Trí nhớ tạm thời:** con người tiếp nhận lượng thông tin khổng lồ mỗi ngày. Hình ảnh, màu sắc nổi bật, khác biệt là cách lọt vào trí nhớ tạm. Ấn tượng giai đoạn này mơ hồ: đẹp, bắt mắt.
 2. **Trí nhớ sâu hơn:** khi HTND xuất hiện **lặp lại** và kích thích sự chú ý, khách tập trung vào một nét tính cách cụ thể. Lúc này thương hiệu có vị trí trong tâm trí và bắt đầu tác động tới quyết định mua.
 
 Hệ quả thực hành: nhất quán quan trọng hơn sáng tạo từng ấn phẩm; mỗi lần đổi màu, đổi logo tùy hứng là xóa bớt dấu đã ghi.
@@ -1567,6 +1537,7 @@ Tuân thủ quy tắc không có nghĩa là áp dụng cứng nhắc. Nhiều y�
 | Viral video | lồng thương hiệu qua hình ảnh sản phẩm/kết quả (mái tóc, nụ cười…) thay vì logo | khách né nội dung quảng cáo lộ liễu |
 | Ảnh thương hiệu | chọn "nước ảnh" hợp tông màu nhận diện | nhận diện qua màu ảnh |
 | Tết, Giáng sinh, sinh nhật thương hiệu | thay áo ngắn hạn: thêm biểu tượng/texture lễ hội vào logo; phối màu lễ hội (đỏ Tết, xanh thông Noel, vàng ánh kim) với màu/họa tiết nhận diện | tạo không khí, vẫn giữ dấu ấn cốt lõi |
+| Đồng thương hiệu, nhiều logo trên một ấn phẩm | xác định ai là chính; logo ngang hàng thì cân theo kích thước quang học, cách nhau ít nhất một vùng an toàn; dải logo quá nhiều màu thì dùng bản đơn sắc | thứ bậc rõ, không logo nào lấn logo nào |
 | Tài chính, ngân hàng | tuân thủ chặt quy tắc vị trí, kích thước logo, tỉ lệ màu, họa tiết | ngành cần chuẩn chỉnh, tin cậy |
 
 #### Mức tối thiểu cần quy chuẩn
@@ -1643,7 +1614,7 @@ Hình và màu gây ấn tượng tức thì; chữ buộc người xem đọc �
 | Viết tay | tự nhiên, thân thiện, hơi hoài cổ, thủ thỉ tâm tình | thủ công, tỉ mỉ; làm điểm nhấn hoặc thông điệp ngắn |
 | Trang trí | gây chú ý, nhiều biến tấu, dùng điều độ | điểm nhấn chữ logo (nước ngọt dùng script Spencerian cho logo, nhưng nội dung dùng sans) |
 
-Số liệu tham khảo do TUPN tổng hợp về kiểu chữ nhận diện của các thương hiệu thế giới: chữ không chân chiếm phần lớn nhất (~63%).
+Trong các thương hiệu lớn, chữ không chân là kiểu hay gặp nhất.
 
 ##### Quản trị chữ
 - **Đồng bộ:** mỗi thương hiệu giới hạn 1–2 kiểu chữ; quy định một typeface chính (có sẵn, chỉnh từ có sẵn, hoặc thiết kế riêng) với quy định dùng (in hoa/đậm cho tiêu đề, thường/nghiêng cho nội dung). Thêm **font cơ bản thay thế** khi font nhận diện không dùng được (PowerPoint, email) hoặc cho văn bản chính thống (hợp đồng, biên bản, giấy phép).
@@ -1753,7 +1724,7 @@ Logo là dấu hiệu nhận diện đặc thù và đơn giản, như chữ ký
 #### 2. Màu sắc
 
 ##### Vai trò
-Màu là giao tiếp phi ngôn ngữ, đơn giản và dễ tạo cảm xúc hơn logo. Số liệu tham khảo do TUPN tổng hợp (nên kiểm chứng trước khi trích dẫn cho khách): màu tăng nhận diện thương hiệu tới 80% (Loyola University Maryland); 84,7% người được hỏi cho màu là lý do đầu tiên mua; ~90% đánh giá ban đầu về sản phẩm dựa trên màu; quảng cáo màu tăng lượng người đọc tới 40%. Trong các thương hiệu hàng đầu thế giới: xanh dương nhiều nhất (~33%), đỏ (~29%); khoảng 95% chỉ dùng 1–2 màu nhận diện.
+Màu là giao tiếp phi ngôn ngữ, đơn giản và dễ tạo cảm xúc hơn logo. Dùng nhất quán, màu giúp khách nhận ra thương hiệu trước khi đọc tên và ảnh hưởng tới ấn tượng đầu về sản phẩm. Các thương hiệu lớn hay dùng xanh dương và đỏ, phần nhiều chỉ giữ 1–2 màu nhận diện.
 
 Màu thương hiệu có thể là một màu, một cặp, hay một dải nhiều màu (ví dụ một hãng công nghệ dùng bốn màu theo thứ tự "phá luật" để nói sự năng động). Đi ngược quy ước ngành (rau sạch không dùng xanh) vẫn được, nhưng tốn thời gian thuyết phục thị trường hơn.
 
@@ -1922,9 +1893,7 @@ Không dán cả khối mã SVG vào câu trả lời nếu đã giao file. Theo
 | Script (tùy chọn, Python 3): `contrast.py` đo tương phản, `svg_lint.py` soát SVG, `vn_glyphs.py` kiểm font đủ chữ Việt, `text_to_path.py` đổi chữ thành path (hai script sau cần `pip install fonttools`) | `scripts/` |
 
 ---
-Thuộc bộ TUPN. Việc trải nhiều mảng (ví dụ logo + guideline + kiểm ấn phẩm, hoặc làm thương hiệu trọn gói) thì dùng skill điều phối `tupn` (gõ `/tupn`).
-
-Bộ skill TUPN — tác giả Phạm Ngọc Tú (SĐT/Zalo 0915451313 · led14900@gmail.com).
+Thuộc bộ TUPN, tác giả Phạm Ngọc Tú (SĐT/Zalo 0915451313 · led14900@gmail.com). Việc trải nhiều mảng: dùng `tupn` (gõ `/tupn`).
 
 
 ---
@@ -2233,7 +2202,7 @@ Sàn 4,5:1 áp cho chữ thường; chữ lớn (từ khoảng 18 pt, hoặc 14 
 
 #### Luật
 
-- 1–2 màu chính, 1 màu nhấn; symbol + wordmark tối đa 4 màu, tốt nhất 3. (Số liệu tham khảo do TUPN tổng hợp: ~95% thương hiệu hàng đầu chỉ dùng 1–2 màu nhận diện.)
+- 1–2 màu chính, 1 màu nhấn; symbol + wordmark tối đa 4 màu, tốt nhất 3. Phần nhiều thương hiệu lớn chỉ dùng 1–2 màu nhận diện.
 - Không gradient trang trí, bóng đổ, ánh kim, glow trong logo chính.
 - Logo phải đứng được ở **một màu**: không hình nào chỉ phân biệt nhờ màu; hai mảng khác màu sát nhau cần khe thở hoặc khoét evenodd.
 - Đỏ + vàng là màu quốc kỳ: đỏ trên vàng hay sao vàng trên đỏ dễ đọc thành biểu tượng quốc gia — dùng có chủ ý.
@@ -2474,9 +2443,7 @@ Câu đầu nói chế độ và định dạng sẽ giao (tài liệu, slide, m
 | Script đo tương phản và lập bảng cặp chữ/nền (tùy chọn, Python 3, không cần thư viện ngoài) | `scripts/contrast.py` |
 
 ---
-Thuộc bộ TUPN. Việc trải nhiều mảng (ví dụ logo + guideline + kiểm ấn phẩm, hoặc làm thương hiệu trọn gói) thì dùng skill điều phối `tupn` (gõ `/tupn`).
-
-Bộ skill TUPN — tác giả Phạm Ngọc Tú (SĐT/Zalo 0915451313 · led14900@gmail.com).
+Thuộc bộ TUPN, tác giả Phạm Ngọc Tú (SĐT/Zalo 0915451313 · led14900@gmail.com). Việc trải nhiều mảng: dùng `tupn` (gõ `/tupn`).
 
 
 ---

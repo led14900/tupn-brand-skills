@@ -1,6 +1,6 @@
 ---
 name: brand-guideline-vn
-description: Soạn TÀI LIỆU quy chuẩn nhận diện thương hiệu (brand guideline, brand book, brand manual, cẩm nang / sổ tay nhận diện) bằng tiếng Việt hoặc song ngữ từ tài sản thương hiệu có sẵn — tính cách, logo (phiên bản, vùng an toàn, kích thước tối thiểu, nền cho phép, cách dùng sai), màu (mã HEX/RGB/CMYK/Pantone, tỉ lệ, cặp chữ/nền đo tương phản), chữ (font chính, font thay thế, quy tắc riêng cho chữ Việt có dấu), họa tiết, hình ảnh, bố cục, ứng dụng, linh hoạt, quy trình duyệt — kèm quick guide 1 trang và design tokens. Dùng khi người dùng nói "làm brand guideline", "viết cẩm nang thương hiệu", "brand book", "quy chuẩn logo", "hướng dẫn dùng logo cho đối tác/nhà in", "chuẩn hóa guideline cũ", "dịch guideline sang tiếng Việt", "design tokens", "logo usage guide", hoặc gửi logo, màu, font và muốn một tài liệu quy chuẩn. Không dùng để thiết kế hay chấm logo (dùng logo-design-vn); rà soát độ đồng bộ thực tế, kế hoạch rebrand (dùng brand-identity-system-vn); góp ý một poster, banner (dùng design-review-vn).
+description: Soạn TÀI LIỆU quy chuẩn nhận diện từ logo, màu, font có sẵn, tiếng Việt hoặc song ngữ, kèm quick guide 1 trang và design tokens. Dùng khi người dùng nói "làm brand guideline", "brand book", "cẩm nang thương hiệu", "sổ tay nhận diện", "quy chuẩn logo", "hướng dẫn dùng logo cho nhà in", "chuẩn hóa guideline cũ", "design tokens". Không dùng để vẽ hay chấm logo (logo-design-vn) hay kiểm độ đồng bộ thực tế (brand-identity-system-vn).
 ---
 
 # Soạn brand guideline
@@ -82,6 +82,4 @@ Câu đầu nói chế độ và định dạng sẽ giao (tài liệu, slide, m
 | Script đo tương phản và lập bảng cặp chữ/nền (tùy chọn, Python 3, không cần thư viện ngoài) | `scripts/contrast.py` |
 
 ---
-Thuộc bộ TUPN. Việc trải nhiều mảng (ví dụ logo + guideline + kiểm ấn phẩm, hoặc làm thương hiệu trọn gói) thì dùng skill điều phối `tupn` (gõ `/tupn`).
-
-Bộ skill TUPN — tác giả Phạm Ngọc Tú (SĐT/Zalo 0915451313 · led14900@gmail.com).
+Thuộc bộ TUPN, tác giả Phạm Ngọc Tú (SĐT/Zalo 0915451313 · led14900@gmail.com). Việc trải nhiều mảng: dùng `tupn` (gõ `/tupn`).

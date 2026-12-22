@@ -1,6 +1,6 @@
 ---
 name: design-review-vn
-description: Thẩm định và góp ý MỘT ấn phẩm truyền thông marketing hoặc một bộ cùng chiến dịch (poster, banner, bài đăng và carousel mạng xã hội, tờ rơi, brochure, profile, hồ sơ năng lực, slide, name card, bao bì, landing page, standee, storyboard video) theo khung 20 câu hỏi và 9 bí kíp thẩm mỹ ứng dụng; xếp lỗi theo mức, viết feedback cho designer, viết brief, duyệt lại vòng sửa. Dùng khi người dùng gửi ảnh/PDF/link thiết kế và hỏi "thiết kế này ổn không", "góp ý poster", "duyệt banner", "sao nhìn rối", "chọn phương án nào", "viết brief cho designer", "phân cấp thông tin", "kiểm tra trước khi in", "designer sửa xong rồi xem lại", "review my design", "design feedback", kể cả khi họ chỉ nói "xem giúp cái này" kèm một hình quảng cáo. Không dùng để vẽ hay chấm logo (dùng logo-design-vn); soạn brand guideline (dùng brand-guideline-vn); rà soát độ đồng bộ nhận diện trên nhiều điểm chạm (dùng brand-identity-system-vn).
+description: Thẩm định, góp ý MỘT ấn phẩm marketing hoặc một bộ cùng chiến dịch: poster, banner, bài đăng, brochure, profile, slide, bao bì, landing page. Dùng khi người dùng gửi thiết kế và hỏi "ổn không", "góp ý", "duyệt banner", "sao nhìn rối", "chọn phương án nào", "kiểm tra trước khi in", "viết brief cho designer", "review my design". Không dùng cho logo (logo-design-vn) hay độ đồng bộ nhiều điểm chạm (brand-identity-system-vn).
 ---
 
 # Thẩm định thiết kế truyền thông
@@ -36,17 +36,7 @@ Thiếu bối cảnh mà người dùng không trả lời: suy ra mục tiêu v
 
 ### Đầu vào không phải một ảnh rõ nét
 
-Cách xử lý chi tiết ở `references/tinh-huong-dau-vao.md`. Tóm tắt:
-
-| Đầu vào | Làm gì |
-|---|---|
-| Chỉ có mô tả bằng lời | thẩm định phần suy ra được (thứ bậc thông tin, lượng chữ, lựa chọn font/màu theo mô tả); nói rõ chưa nhìn thấy thiết kế; xin ảnh |
-| Ảnh nhỏ, mờ, chụp lệch | chấm phân cấp, bố cục, màu; không kết luận về chữ nhỏ, chất lượng ảnh, căn gióng tinh; ghi vào "Chưa kiểm được" |
-| PDF/tài liệu nhiều trang (profile, brochure, hồ sơ năng lực, slide) | chấm nhịp cả tập trước (bìa, lưới, hệ tiêu đề, độ lặp lại), rồi soi kỹ bìa + 2–3 trang tiêu biểu + trang yếu nhất; ghi số trang cho mỗi nhận xét |
-| Ảnh chụp website, landing page | thêm kiểm màn hình đầu tiên, nút kêu gọi hành động, bản di động; không phán về tốc độ hay tương tác |
-| Carousel, bộ bài đăng | chấm ảnh đầu (có giữ người lướt không), mạch chuyện giữa các ảnh, ảnh cuối (lời kêu gọi), độ đồng bộ cả bộ |
-| Storyboard, khung hình video/TVC | chấm 3 giây đầu, chữ trên hình, vùng an toàn của nền tảng, lúc và cách thương hiệu xuất hiện; không phán về nhịp dựng, âm thanh nếu chưa xem video |
-| Tài liệu song ngữ Việt–Anh | thêm kiểm thứ bậc hai ngôn ngữ và dấu tiếng Việt (`references/chu-viet-de-doc.md`) |
+Mô tả bằng lời, ảnh mờ, tài liệu nhiều trang, ảnh chụp website, carousel, storyboard, ấn phẩm B2B hay song ngữ: đọc mục tương ứng trong `references/tinh-huong-dau-vao.md` trước khi chấm. Luật chung: chấm phần nhìn được, phần không nhìn được ghi vào "Chưa kiểm được", xin đúng thứ còn thiếu bằng một câu; tài liệu nhiều trang thì mỗi nhận xét kèm số trang.
 
 ### 1. Ấn tượng 5 giây
 
@@ -136,7 +126,7 @@ Người dùng chỉ hỏi nhanh ("ổn không?") thì trả lời gọn: kết 
 - Tương phản chữ/nền ước lượng bằng mắt là ước lượng; có mã màu và công cụ thì đo (chữ thường cần khoảng 4,5:1, chữ lớn 3:1).
 - Không tự nhận đã "đối chiếu guideline" nếu người dùng chưa đưa guideline; khi đó chỉ nhận xét tính nhất quán nội tại.
 - Ý nghĩa màu sắc phụ thuộc văn hóa và trải nghiệm cá nhân; bảng ý nghĩa màu là gợi ý, không phải luật.
-- Các con số thống kê trong tài liệu tham khảo là số liệu tham khảo do TUPN tổng hợp; trước khi đưa vào báo cáo cho khách, kiểm chứng lại và ghi nguồn gốc, đừng trình bày như sự thật đã kiểm chứng.
+- Không đưa số liệu thị trường, tỉ lệ phần trăm vào báo cáo nếu không có nguồn dẫn được.
 
 ## Tài liệu kèm theo
 
@@ -151,6 +141,4 @@ Người dùng chỉ hỏi nhanh ("ổn không?") thì trả lời gọn: kết 
 | Ví dụ thẩm định mẫu (lỗi điển hình, cách sửa, một báo cáo điền đủ) | `references/vi-du-tham-dinh.md` |
 
 ---
-Thuộc bộ TUPN. Việc trải nhiều mảng (ví dụ logo + guideline + kiểm ấn phẩm, hoặc làm thương hiệu trọn gói) thì dùng skill điều phối `tupn` (gõ `/tupn`).
-
-Bộ skill TUPN — tác giả Phạm Ngọc Tú (SĐT/Zalo 0915451313 · led14900@gmail.com).
+Thuộc bộ TUPN, tác giả Phạm Ngọc Tú (SĐT/Zalo 0915451313 · led14900@gmail.com). Việc trải nhiều mảng: dùng `tupn` (gõ `/tupn`).

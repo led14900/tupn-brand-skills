@@ -19,13 +19,13 @@ Mỗi dòng không đạt ghi kèm: điểm chạm nào, mức (Nặng / Vừa /
 - [ ] Không thêm hiệu ứng (bóng, viền, xoay), không đổi màu ngoài bảng, không tách ghép lại
 - [ ] Favicon/app icon dùng bản đơn giản hóa
 - [ ] Thi công trên chất liệu đặc biệt đúng bản âm/dương/đơn sắc
-- [ ] Tình trạng bảo hộ nhãn hiệu (đã đăng ký? thời hạn?) — ghi "chưa kiểm" nếu không có dữ liệu
+- [ ] Tình trạng bảo hộ nhãn hiệu (đã đăng ký? gia hạn 10 năm/lần? có theo dõi nhãn hiệu nhái?) — ghi "chưa kiểm" nếu không có dữ liệu
 
 ## 2. Màu sắc
 - [ ] Màu chính xuất hiện ở mọi điểm chạm
 - [ ] Mã màu đúng hệ (in CMYK, màn hình RGB/HEX)
 - [ ] Bản in thực tế không lệch quá mức chấp nhận (so với mẫu chuẩn)
-- [ ] Tỉ lệ chính/phụ/nhấn hợp lý; màu chính dùng cho thông tin quan trọng
+- [ ] Tỉ lệ chính/phụ/nhấn hợp lý (thường khoảng 60/30/10); màu chính dùng cho thông tin quan trọng
 - [ ] Màu phụ trợ dùng có kế hoạch, không tràn lan
 - [ ] Không lẫn với đối thủ trực tiếp (đặt cạnh nhau để so)
 - [ ] Hợp văn hóa thị trường mục tiêu
