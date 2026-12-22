@@ -87,4 +87,4 @@ Cứ mô tả bằng lời thường, tôi sẽ chọn đúng quy trình.
 - Trả lời bằng tiếng Việt, trừ khi người dùng viết bằng ngôn ngữ khác.
 
 ---
-Bộ skill TUPN — tác giả Phạm Ngọc Tú (SĐT/Zalo 0915451313 · led14900@gmail.com).
+Bộ skill TUPN — tác giả Phạm Ngọc Tú.

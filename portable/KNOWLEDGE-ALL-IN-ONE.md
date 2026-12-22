@@ -1,6 +1,6 @@
-# KIẾN THỨC GỘP — Bộ skill Thiết kế & Nhận diện thương hiệu TUPN (v1.3.0)
+# KIẾN THỨC GỘP — Bộ skill Thiết kế & Nhận diện thương hiệu TUPN (v1.3.1)
 
-Tác giả: Phạm Ngọc Tú — SĐT/Zalo: 0915451313 — Email: led14900@gmail.com
+Tác giả: Phạm Ngọc Tú
 
 File tri thức một tệp cho Custom GPT / Gem / bot không hỗ trợ Agent Skills: gồm toàn bộ SKILL.md, references và mẫu của 5 skill (tupn là cổng điều phối). Phần thiết kế logo phỏng theo vnlogos (MIT, © Nguyễn Văn Rin) — xem README.
 
@@ -100,7 +100,7 @@ Cứ mô tả bằng lời thường, tôi sẽ chọn đúng quy trình.
 - Trả lời bằng tiếng Việt, trừ khi người dùng viết bằng ngôn ngữ khác.
 
 ---
-Bộ skill TUPN — tác giả Phạm Ngọc Tú (SĐT/Zalo 0915451313 · led14900@gmail.com).
+Bộ skill TUPN — tác giả Phạm Ngọc Tú.
 
 
 ---
@@ -245,7 +245,7 @@ Người dùng chỉ hỏi nhanh ("ổn không?") thì trả lời gọn: kết 
 | Ví dụ thẩm định mẫu (lỗi điển hình, cách sửa, một báo cáo điền đủ) | `references/vi-du-tham-dinh.md` |
 
 ---
-Thuộc bộ TUPN, tác giả Phạm Ngọc Tú (SĐT/Zalo 0915451313 · led14900@gmail.com). Việc trải nhiều mảng: dùng `tupn` (gõ `/tupn`).
+Thuộc bộ TUPN, tác giả Phạm Ngọc Tú. Việc trải nhiều mảng: dùng `tupn` (gõ `/tupn`).
 
 
 ---
@@ -1093,7 +1093,7 @@ Chi tiết, mẫu bảng và checklist ở `references/quan-tri-va-chuyen-doi.md
 | Thương hiệu B2B, công nghiệp, dự án; tài liệu song ngữ; nhiều logo đối tác | `references/b2b-cong-nghiep-song-ngu.md` |
 
 ---
-Thuộc bộ TUPN, tác giả Phạm Ngọc Tú (SĐT/Zalo 0915451313 · led14900@gmail.com). Việc trải nhiều mảng: dùng `tupn` (gõ `/tupn`).
+Thuộc bộ TUPN, tác giả Phạm Ngọc Tú. Việc trải nhiều mảng: dùng `tupn` (gõ `/tupn`).
 
 
 ---
@@ -1893,7 +1893,7 @@ Không dán cả khối mã SVG vào câu trả lời nếu đã giao file. Theo
 | Script (tùy chọn, Python 3): `contrast.py` đo tương phản, `svg_lint.py` soát SVG, `vn_glyphs.py` kiểm font đủ chữ Việt, `text_to_path.py` đổi chữ thành path (hai script sau cần `pip install fonttools`) | `scripts/` |
 
 ---
-Thuộc bộ TUPN, tác giả Phạm Ngọc Tú (SĐT/Zalo 0915451313 · led14900@gmail.com). Việc trải nhiều mảng: dùng `tupn` (gõ `/tupn`).
+Thuộc bộ TUPN, tác giả Phạm Ngọc Tú. Việc trải nhiều mảng: dùng `tupn` (gõ `/tupn`).
 
 
 ---
@@ -2443,7 +2443,7 @@ Câu đầu nói chế độ và định dạng sẽ giao (tài liệu, slide, m
 | Script đo tương phản và lập bảng cặp chữ/nền (tùy chọn, Python 3, không cần thư viện ngoài) | `scripts/contrast.py` |
 
 ---
-Thuộc bộ TUPN, tác giả Phạm Ngọc Tú (SĐT/Zalo 0915451313 · led14900@gmail.com). Việc trải nhiều mảng: dùng `tupn` (gõ `/tupn`).
+Thuộc bộ TUPN, tác giả Phạm Ngọc Tú. Việc trải nhiều mảng: dùng `tupn` (gõ `/tupn`).
 
 
 ---

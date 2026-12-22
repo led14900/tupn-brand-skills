@@ -123,4 +123,4 @@ Chi tiết, mẫu bảng và checklist ở `references/quan-tri-va-chuyen-doi.md
 | Thương hiệu B2B, công nghiệp, dự án; tài liệu song ngữ; nhiều logo đối tác | `references/b2b-cong-nghiep-song-ngu.md` |
 
 ---
-Thuộc bộ TUPN, tác giả Phạm Ngọc Tú (SĐT/Zalo 0915451313 · led14900@gmail.com). Việc trải nhiều mảng: dùng `tupn` (gõ `/tupn`).
+Thuộc bộ TUPN, tác giả Phạm Ngọc Tú. Việc trải nhiều mảng: dùng `tupn` (gõ `/tupn`).

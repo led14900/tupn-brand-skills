@@ -69,7 +69,7 @@ def knowledge(version):
         toc.append(f"- **{skill}**: {', '.join(names)}")
         parts += [f"## [{skill}] {n}\n\n{demote(p.read_text(encoding='utf-8'))}\n" for n, p in zip(names, mds)]
     head = (f"# KIẾN THỨC GỘP — Bộ skill Thiết kế & Nhận diện thương hiệu TUPN (v{version})\n\n"
-            "Tác giả: Phạm Ngọc Tú — SĐT/Zalo: 0915451313 — Email: led14900@gmail.com\n\n"
+            "Tác giả: Phạm Ngọc Tú\n\n"
             "File tri thức một tệp cho Custom GPT / Gem / bot không hỗ trợ Agent Skills: gồm toàn bộ SKILL.md, "
             "references và mẫu của 5 skill (tupn là cổng điều phối). Phần thiết kế logo phỏng theo vnlogos "
             "(MIT, © Nguyễn Văn Rin) — xem README.\n\n## Mục lục\n" + "\n".join(toc) + "\n")

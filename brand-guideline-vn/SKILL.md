@@ -82,4 +82,4 @@ Câu đầu nói chế độ và định dạng sẽ giao (tài liệu, slide, m
 | Script đo tương phản và lập bảng cặp chữ/nền (tùy chọn, Python 3, không cần thư viện ngoài) | `scripts/contrast.py` |
 
 ---
-Thuộc bộ TUPN, tác giả Phạm Ngọc Tú (SĐT/Zalo 0915451313 · led14900@gmail.com). Việc trải nhiều mảng: dùng `tupn` (gõ `/tupn`).
+Thuộc bộ TUPN, tác giả Phạm Ngọc Tú. Việc trải nhiều mảng: dùng `tupn` (gõ `/tupn`).

@@ -1,6 +1,11 @@
 # CHANGELOG — Bộ skill Thiết kế & Nhận diện thương hiệu TUPN
 
-Tác giả: Phạm Ngọc Tú — SĐT/Zalo: 0915451313 — Email: led14900@gmail.com
+Tác giả: Phạm Ngọc Tú
+
+## 1.3.1
+
+- Thông tin liên hệ chỉ còn ở README, không nằm trong từng SKILL.md và các gói.
+- Thêm `.claude-plugin/marketplace.json`: cài được bằng lệnh `/plugin` của Claude Code.
 
 ## 1.3.0
 

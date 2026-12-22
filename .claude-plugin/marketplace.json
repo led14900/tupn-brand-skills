@@ -1,0 +1,24 @@
+{
+  "name": "tupn",
+  "owner": {
+    "name": "Phạm Ngọc Tú"
+  },
+  "metadata": {
+    "description": "Bộ skill TUPN về thiết kế và nhận diện thương hiệu (tiếng Việt)"
+  },
+  "plugins": [
+    {
+      "name": "tupn-brand-skills",
+      "source": "./",
+      "description": "Thẩm định ấn phẩm, hệ thống nhận diện, logo Việt, brand guideline. Gõ /tupn để bắt đầu.",
+      "strict": false,
+      "skills": [
+        "./tupn",
+        "./design-review-vn",
+        "./brand-identity-system-vn",
+        "./logo-design-vn",
+        "./brand-guideline-vn"
+      ]
+    }
+  ]
+}

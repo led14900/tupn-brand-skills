@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img alt="version" src="https://img.shields.io/badge/version-1.3.0-8A4521">
+  <img alt="version" src="https://img.shields.io/badge/version-1.3.1-8A4521">
   <img alt="skills" src="https://img.shields.io/badge/skills-5-2E3A5C">
   <img alt="language" src="https://img.shields.io/badge/ngôn_ngữ-Tiếng_Việt-3F6B4F">
   <img alt="standard" src="https://img.shields.io/badge/chuẩn-SKILL.md-C98A2E">
@@ -107,7 +107,7 @@ Mẫu sẵn: `assets/guideline-template.md` (12 phần + quick guide 1 trang) v�
 | Nền tảng | Cách cài |
 |---|---|
 | **Claude app** (web/desktop) | **Plugins → Add → Upload plugin** → `dist/TUPN-brand-skills-plugin.zip` (đủ 5 skill). Hoặc upload lẻ từng file `.skill` trong `dist/` |
-| **Claude Code** | `npx skills add led14900/tupn-brand-skills`, hoặc chép các thư mục skill vào `~/.claude/skills/` |
+| **Claude Code** | `/plugin install tupn-brand-skills --marketplace led14900/tupn-brand-skills`, hoặc `npx skills add led14900/tupn-brand-skills`, hoặc chép các thư mục skill vào `~/.claude/skills/` |
 | **ChatGPT** (gói có Skills) | Skills → Create → Upload → chọn từng file `.skill`/`.zip` (mỗi file một skill) |
 | **OpenAI Codex** | chép thư mục skill vào `~/.codex/skills/` (hoặc `.agents/skills/` trong repo) |
 | **Manus** | Skills → Add → Upload → chọn từng `.skill`; gọi bằng `/tupn` |
